@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 1198" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Systems</title>
+  <desc id="desc">Blue geometric Azure emblem above the AZURE SYSTEMS wordmark.</desc>
+  <defs>
+    <linearGradient id="azureBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#079ff4"/>
+      <stop offset=".52" stop-color="#0875e9"/>
+      <stop offset="1" stop-color="#064bc9"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#azureBlue)">
+    <path d="M624 182 701 312 459 733 300 733Z"/>
+    <path d="M717 341 872 601 708 601 638 478Z"/>
+    <path d="M624 626 887 626 949 732 561 732Z"/>
+  </g>
+  <g fill="#F2F4F8" font-family="Montserrat, Avenir Next, Arial, sans-serif" text-anchor="middle">
+    <text x="624" y="940" font-size="174" font-weight="500" letter-spacing="20">AZURE</text>
+    <text x="624" y="1036" font-size="66" font-weight="700" letter-spacing="34">SYSTEMS</text>
+  </g>
+  <g fill="#F2F4F8">
+    <path d="M106 1008h182v6H106zM955 1008h182v6H955z"/>
+  </g>
+</svg>

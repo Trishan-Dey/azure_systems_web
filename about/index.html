@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+
+.hero-radial-field { background: radial-gradient(60% 55% at 70% 35%, rgba(57, 139, 255, 0.14) 0%, rgba(130, 113, 217, 0.08) 45%, rgba(5, 6, 9, 0) 100%); }
+    @media (pointer: fine) { .liquid-cursor-active, .liquid-cursor-active a, .liquid-cursor-active button { cursor: none; } }
+    #liquid-cursor-root { pointer-events: none; position: fixed; inset: 0; z-index: 9999; overflow: hidden; }
+    .cursor-orb { position: fixed; top: 0; left: 0; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: 9999px; background-color: #55C7FF; mix-blend-mode: screen; will-change: transform; transition: width 200ms ease, height 200ms ease, margin 200ms ease, background-color 200ms ease; }
+    .cursor-ring { position: fixed; top: 0; left: 0; width: 40px; height: 40px; margin-left: -20px; margin-top: -20px; border-radius: 9999px; border: 1px solid rgba(85, 199, 255, 0.45); will-change: transform; transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1), height 220ms cubic-bezier(0.16, 1, 0.3, 1), margin 220ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease; }
+    .cursor-ring.is-hovering { width: 58px; height: 58px; margin-left: -29px; margin-top: -29px; border-color: rgba(57, 139, 255, 0.85); background-color: rgba(57, 139, 255, 0.08); }
+    .cursor-orb.is-hovering { width: 6px; height: 6px; margin-left: -3px; margin-top: -3px; background-color: #F2F4F8; }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a.rounded-full, button.rounded-full { transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 220ms ease; }
+    a.rounded-full:active, button.rounded-full:active { transform: scale(0.97); }
+    article.rounded-xl, .project-item, .research-item { transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), border-color 220ms ease, box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+    @media (hover: hover) { article.rounded-xl:hover, .project-item:hover, .research-item:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -12px rgba(5, 6, 9, 0.7), 0 0 0 1px rgba(57, 139, 255, 0.16); } }
+    article.rounded-xl:active, .project-item:active, .research-item:active { transform: scale(0.99); }
+    #mobile-nav-drawer { opacity: 0; transform: translateY(-8px); transition: opacity 260ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1); }
+    #mobile-nav-drawer.is-open { opacity: 1; transform: translateY(0); }
+    #mobile-nav-drawer .mobile-nav-link { opacity: 0; transform: translateY(10px); transition: opacity 280ms cubic-bezier(0.16, 1, 0.3, 1), transform 280ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, color 150ms ease; }
+    #mobile-nav-drawer.is-open .mobile-nav-link { opacity: 1; transform: translateY(0); }
+    .reveal-ready { transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-pending { transform: translateY(18px) scale(0.99); }
+    .reveal-visible { transform: translateY(0) scale(1); }
+  </style>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <title>About Azure Systems | Technology &amp; Engineering Startup</title>
+  <meta name="description" content="Learn about Azure Systems: a student-led team building practical systems in aerospace, robotics, artificial intelligence and embedded systems.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://azure-systems-web.azuresystems.workers.dev/about/">
+  <link rel="sitemap" type="application/xml" href="https://azure-systems-web.azuresystems.workers.dev/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/azure-systems-symbol.svg">
+  <link rel="mask-icon" href="/assets/azure-systems-symbol.svg" color="#0875e9">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#050609">
+  <meta property="og:site_name" content="Azure Systems">
+  <meta property="og:title" content="About Azure Systems | Technology &amp; Engineering Startup">
+  <meta property="og:description" content="Learn about Azure Systems: a student-led team building practical systems in aerospace, robotics, artificial intelligence and embedded systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azure-systems-web.azuresystems.workers.dev/about/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <meta property="og:image:width" content="1052">
+  <meta property="og:image:height" content="752">
+  <meta property="og:image:alt" content="GENESIS 1.0 / HAPS CUBE-01 CubeSat prototype by Azure Systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Azure Systems | Technology &amp; Engineering Startup">
+  <meta name="twitter:description" content="Learn about Azure Systems: a student-led team building practical systems in aerospace, robotics, artificial intelligence and embedded systems.">
+  <meta name="twitter:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://azure-systems-web.azuresystems.workers.dev/#organization","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","logo":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/azure-systems-symbol.svg"},"description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","email":"azuresystems2@gmail.com","sameAs":["https://instagram.com/azure_systems","https://youtube.com/@azuresystems"]},{"@type":"WebSite","@id":"https://azure-systems-web.azuresystems.workers.dev/#website","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","publisher":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://azure-systems-web.azuresystems.workers.dev/about/#webpage","url":"https://azure-systems-web.azuresystems.workers.dev/about/","name":"About Azure Systems | Technology & Engineering Startup","description":"Learn about Azure Systems: a student-led team building practical systems in aerospace, robotics, artificial intelligence and embedded systems.","isPartOf":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#website"},"about":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en","dateModified":"2026-12-17","primaryImageOfPage":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png","width":1052,"height":752}},{"@type":"BreadcrumbList","@id":"https://azure-systems-web.azuresystems.workers.dev/about/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://azure-systems-web.azuresystems.workers.dev/"},{"@type":"ListItem","position":2,"name":"About","item":"https://azure-systems-web.azuresystems.workers.dev/about/"}]}]}</script>
+</head>
+<body class="bg-void-bg text-on-background font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-primary focus:text-on-primary focus:font-label">Skip to main content</a>
+
+  <div id="liquid-cursor-root" aria-hidden="true" class="hidden">
+    <div id="cursor-ring" class="cursor-ring"></div>
+    <div id="cursor-orb" class="cursor-orb"></div>
+  </div>
+
+  <!-- Compact Pill Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 px-page-margin pt-gutter-md pointer-events-none">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+      <a href="/" data-cursor="link" class="pointer-events-auto inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-low border border-outline-variant hover:border-outline transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+        <img src="/assets/azure-systems-symbol.svg" alt="Azure Systems logo" class="w-7 h-7 object-contain" width="649" height="551" decoding="async" loading="eager">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tracking-wide">AZURE SYSTEMS</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="pointer-events-auto hidden lg:flex items-center gap-gutter-xs px-2 py-1.5 rounded-full bg-surface-low border border-outline-variant">
+        <a href="/" data-cursor="link" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Home</a>
+        <a href="/about/" data-cursor="link" aria-current="page" class="px-4 py-1.5 rounded-full bg-surface-high text-on-surface font-label text-label-md transition-colors duration-state-change">About</a>
+        <a href="/projects/" data-cursor="link" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Projects</a>
+        <a href="/team/" data-cursor="link" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Team</a>
+        <a href="/research-innovation/" data-cursor="link" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">Research</a>
+        <a href="/news-updates/" data-cursor="link" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">News</a>
+      </nav>
+
+      <div class="pointer-events-auto flex items-center gap-gutter-sm">
+        <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" data-cursor="link" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-full bg-primary text-on-primary font-label transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate</span>
+        </a>
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-low text-on-surface border border-outline hover:border-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation" class="fixed inset-0 z-50 bg-void-bg flex flex-col justify-between p-page-margin lg:hidden">
+    <div class="flex items-center justify-between">
+      <div class="inline-flex items-center gap-gutter-sm">
+        <img src="/assets/azure-systems-symbol.svg" alt="Azure Systems logo" class="w-8 h-8 object-contain" width="649" height="551" decoding="async" loading="lazy">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">AZURE SYSTEMS</span>
+      </div>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-outline hover:border-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav aria-label="Mobile links" class="flex flex-col gap-gutter-md my-auto">
+      <a href="/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Home</a>
+      <a href="/about/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface py-2 border-b border-outline-variant">About</a>
+      <a href="/projects/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Projects</a>
+      <a href="/team/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Team</a>
+      <a href="/research-innovation/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Research &amp; Innovation</a>
+      <a href="/news-updates/" class="mobile-nav-link font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">News &amp; Updates</a>
+    </nav>
+    <div class="flex flex-col gap-gutter-md pt-gutter-lg border-t border-outline-variant">
+      <a href="/contact/" class="mobile-nav-link inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-primary text-on-primary font-label">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate With Us</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content" class="pt-32">
+    <!-- Page Hero -->
+    <section class="px-page-margin pb-20 relative overflow-hidden">
+      <div class="absolute inset-0 hero-radial-field pointer-events-none"></div>
+      <div class="relative z-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">ABOUT AZURE SYSTEMS</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-background text-balance">
+            Who We Are
+          <span class="sr-only"> — About Azure Systems</span></h1>
+          <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-variant max-w-prose text-pretty">
+            Azure Systems is a student-led, engineering-focused technology initiative exploring emerging technologies and experimental systems across aerospace, robotics, artificial intelligence, embedded systems and advanced engineering.
+          </p>
+        </div>
+        <div class="lg:col-span-4 bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">CORE ETHOS</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            We believe in hands-on development, technical experimentation and iterative refinement. Our objective is to transform technical curiosity into practical engineering capability.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission Split -->
+    <section class="py-20 px-page-margin border-t border-outline-variant bg-deep-bg">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Vision -->
+        <div class="lg:col-span-5 bg-surface border border-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">01 // VISION</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Capable, accessible, sustainable systems.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              “To contribute to a future where engineering and technology make systems more capable, accessible, sustainable and effective.”
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Our long-term ambition is to grow into a multidisciplinary engineering organisation recognised for practical innovation, technical excellence and meaningful contributions.
+            </p>
+          </div>
+          <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">LONG-TERM HORIZON</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">INNOVATE · INTEGRATE · ELEVATE</span>
+          </div>
+        </div>
+
+        <!-- Mission -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">02 // MISSION</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+              Experimentation to Practical Reality
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              To transform ideas into practical engineering solutions through experimentation, interdisciplinary development, research and collaboration.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">01</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Developing innovative systems and functional prototypes.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">02</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Exploring emerging engineering domains.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">03</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Encouraging technical research and learning.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">04</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Building reliable, affordable and sustainable solutions.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">05</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Collaborating with academic and industry communities.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">06</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Applying engineering to real-world challenges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Workflow Diagram -->
+    <section class="py-20 px-page-margin border-t border-outline-variant bg-void-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">03 // METHODOLOGY</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-background">
+            How Ideas Become Systems
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-md">
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STAGE 01</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Question &amp; Scope</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Define the real-world challenge, physical constraints, and measurable engineering objectives.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STAGE 02</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Architecture</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Integrate embedded computing, sensors, airframes, or autonomous software into a unified blueprint.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STAGE 03</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Hardware Bench</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Assemble multi-layer prototypes, test telemetry links, and validate subsystem behaviour.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STAGE 04</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Iterative Refinement</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Document findings openly, refine tolerances, and prepare verified systems for field trials.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-12 px-page-margin border-t border-outline-variant bg-void-bg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-title text-title-md text-on-surface">AZURE SYSTEMS — Where Vision Meets Tech.</span>
+        <span class="font-mono text-mono-md text-on-surface-variant">© 2026 Azure Systems. We engineer ideas into possibilities.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-variant">
+        <a href="/projects/" class="hover:text-secondary transition-colors">Projects</a>
+        <a href="/research-innovation/" class="hover:text-secondary transition-colors">Research</a>
+        <a href="/team/" class="hover:text-secondary transition-colors">Team</a>
+        <a href="/news-updates/" class="hover:text-secondary transition-colors">News</a>
+        <a href="mailto:azuresystems2@gmail.com" class="hover:text-secondary transition-colors">azuresystems2@gmail.com</a>
+        <a href="https://instagram.com/azure_systems" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">@azure_systems</a>
+        <a href="https://youtube.com/@azuresystems?si=E6BQcpheZ59rpkEB" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/pages/about.js" defer></script>
+
+
+</body></html>

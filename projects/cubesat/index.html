@@ -1,0 +1,514 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/base.css">
+
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+
+</style>
+  <!-- Compact Pill Navigation -->
+  <title>CubeSat Development | GENESIS 1.0 / HAPS | Azure Systems</title>
+  <meta name="description" content="GENESIS 1.0 / HAPS (CUBE-01) is an experimental CubeSat-inspired platform for environmental monitoring, telemetry and disaster-detection research.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/">
+  <link rel="sitemap" type="application/xml" href="https://azure-systems-web.azuresystems.workers.dev/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/azure-systems-symbol.svg">
+  <link rel="mask-icon" href="/assets/azure-systems-symbol.svg" color="#0875e9">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#050609">
+  <meta property="og:site_name" content="Azure Systems">
+  <meta property="og:title" content="CubeSat Development | GENESIS 1.0 / HAPS | Azure Systems">
+  <meta property="og:description" content="GENESIS 1.0 / HAPS (CUBE-01) is an experimental CubeSat-inspired platform for environmental monitoring, telemetry and disaster-detection research.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <meta property="og:image:width" content="1052">
+  <meta property="og:image:height" content="752">
+  <meta property="og:image:alt" content="GENESIS 1.0 / HAPS CUBE-01 CubeSat prototype by Azure Systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CubeSat Development | GENESIS 1.0 / HAPS | Azure Systems">
+  <meta name="twitter:description" content="GENESIS 1.0 / HAPS (CUBE-01) is an experimental CubeSat-inspired platform for environmental monitoring, telemetry and disaster-detection research.">
+  <meta name="twitter:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://azure-systems-web.azuresystems.workers.dev/#organization","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","logo":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/azure-systems-symbol.svg"},"description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","email":"azuresystems2@gmail.com","sameAs":["https://instagram.com/azure_systems","https://youtube.com/@azuresystems"]},{"@type":"WebSite","@id":"https://azure-systems-web.azuresystems.workers.dev/#website","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","publisher":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/#webpage","url":"https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/","name":"CubeSat Development | GENESIS 1.0 / HAPS | Azure Systems","description":"GENESIS 1.0 / HAPS (CUBE-01) is an experimental CubeSat-inspired platform for environmental monitoring, telemetry and disaster-detection research.","isPartOf":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#website"},"about":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en","dateModified":"2026-12-17","primaryImageOfPage":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png","width":1052,"height":752}},{"@type":"BreadcrumbList","@id":"https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://azure-systems-web.azuresystems.workers.dev/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://azure-systems-web.azuresystems.workers.dev/projects/"},{"@type":"ListItem","position":3,"name":"CubeSat","item":"https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/"}]}]}</script>
+</head><body class="bg-void-bg text-on-background font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-primary focus:text-on-primary focus:font-label">Skip to main content</a>
+  <header class="fixed top-0 inset-x-0 z-50 px-page-margin pt-gutter-md pointer-events-none">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+      <a href="/projects/" class="pointer-events-auto inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-low border border-outline-variant hover:border-outline transition-colors">
+        <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">All Projects</span>
+      </a>
+
+      <nav aria-label="Project switcher" class="pointer-events-auto hidden md:flex items-center gap-gutter-xs px-2 py-1.5 rounded-full bg-surface-low border border-outline-variant">
+        <button type="button" data-project-tab="genesis" class="proj-tab px-4 py-1.5 rounded-full bg-surface-high text-on-surface font-label text-label-md">GENESIS 1.0</button>
+        <button type="button" data-project-tab="falcon-x" class="proj-tab px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md">FALCON X</button>
+        <a href="/surge/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md">SURGE</a>
+        <button type="button" data-project-tab="panda" class="proj-tab px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md">PANDA</button>
+        <button type="button" data-project-tab="avride" class="proj-tab px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md">KIVO</button>
+      </nav>
+
+      <a href="/contact/" class="pointer-events-auto inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="pt-28">
+    <div class="md:hidden px-page-margin pb-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <button type="button" data-project-tab="genesis" class="proj-tab px-3 py-1.5 rounded-full bg-surface-high text-on-surface font-label text-label-md">GENESIS 1.0</button>
+        <button type="button" data-project-tab="falcon-x" class="proj-tab px-3 py-1.5 rounded-full bg-surface text-on-surface-variant border border-outline font-label text-label-md">FALCON X</button>
+        <a href="/surge/" class="px-3 py-1.5 rounded-full bg-surface text-on-surface-variant border border-outline font-label text-label-md">SURGE</a>
+        <button type="button" data-project-tab="panda" class="proj-tab px-3 py-1.5 rounded-full bg-surface text-on-surface-variant border border-outline font-label text-label-md">PANDA</button>
+        <button type="button" data-project-tab="avride" class="proj-tab px-3 py-1.5 rounded-full bg-surface text-on-surface-variant border border-outline font-label text-label-md">KIVO</button>
+      </div>
+    </div>
+    <!-- Interactive CubeSat 3D Experience (4-Stage Scroll & Interactive Controls) -->
+    <section id="cubesat-3d-experience" class="px-page-margin pb-20 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">INTERACTIVE HARDWARE MODEL // GENESIS 1.0 (CUBE-01)</span>
+            <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-background">
+              GENESIS 1.0 / HAPS — CubeSat (CUBE-01)
+            </h1>
+          </div>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">
+            Select a stage or subsystem to inspect layers · Drag canvas to orbit
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- 3D Viewport -->
+          <div class="lg:col-span-7 bg-surface-low border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <div class="relative h-80 sm:h-96 lg:h-[460px] w-full bg-void-bg">
+              <canvas id="cubesat-canvas" class="w-full h-full block"></canvas>
+              <div id="webgl-fallback" hidden class="absolute inset-0 flex flex-col items-center justify-center p-gutter-lg text-center gap-gutter-sm bg-surface-low">
+                <img loading="lazy" src="/assets/imported-media/cubesat-bench-prototype.webp" alt="CubeSat prototype hardware bench photo" class="w-56 h-40 object-cover rounded-lg" srcset="/assets/imported-media/cubesat-bench-prototype-480.webp 480w, /assets/imported-media/cubesat-bench-prototype.webp 825w" sizes="(min-width: 1024px) 60vw, 100vw" width="825" height="768" decoding="async">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">WebGL unavailable — showing verified hardware bench photograph.</p>
+              </div>
+              <div class="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-surface border border-outline-variant">
+                <span id="stage-badge" data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">STAGE 1: COMPLETE SATELLITE</span>
+              </div>
+            </div>
+
+            <!-- Stage Controls (Accessible & Mobile-friendly alongside ScrollTrigger) -->
+            <div class="p-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm bg-surface">
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" data-stage="0" class="stage-btn px-3 py-1.5 rounded-full bg-primary text-on-primary font-mono text-label-md">1. Complete</button>
+                <button type="button" data-stage="1" class="stage-btn px-3 py-1.5 rounded-full bg-surface-high text-on-surface-variant font-mono text-label-md">2. Exploded</button>
+                <button type="button" data-stage="2" class="stage-btn px-3 py-1.5 rounded-full bg-surface-high text-on-surface-variant font-mono text-label-md">3. Reassemble</button>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">4-Layer CUBE-01 Stack</span>
+            </div>
+          </div>
+
+          <!-- Component Exploration Inspector -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">SUBSYSTEM INSPECTOR</span>
+              <div class="flex flex-wrap gap-gutter-xs" role="tablist" aria-label="CubeSat subsystems">
+                <button type="button" role="tab" aria-selected="true" data-comp="telemetry" class="comp-btn px-3 py-1.5 rounded-md bg-surface-high border border-primary text-on-surface font-mono text-label-md">Telemetry &amp; GPS</button>
+                <button type="button" role="tab" aria-selected="false" data-comp="sensors" class="comp-btn px-3 py-1.5 rounded-md bg-void-bg border border-outline-variant text-on-surface-variant font-mono text-label-md">Sensor Deck</button>
+                <button type="button" role="tab" aria-selected="false" data-comp="compute" class="comp-btn px-3 py-1.5 rounded-md bg-void-bg border border-outline-variant text-on-surface-variant font-mono text-label-md">Flight Compute</button>
+                <button type="button" role="tab" aria-selected="false" data-comp="solar" class="comp-btn px-3 py-1.5 rounded-md bg-void-bg border border-outline-variant text-on-surface-variant font-mono text-label-md">Solar &amp; Frame</button>
+                <button type="button" role="tab" aria-selected="false" data-comp="camera" class="comp-btn px-3 py-1.5 rounded-md bg-void-bg border border-outline-variant text-on-surface-variant font-mono text-label-md">Camera Module</button>
+              </div>
+
+              <div id="comp-details" class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <h2 id="comp-name" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Top Deck: RF Telemetry &amp; GPS Module</h2>
+                <p id="comp-purpose" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Handles long-range packet telemetry and positional lock via a ceramic patch antenna.
+                </p>
+                <dl class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+                  <div class="bg-void-bg border border-outline-variant rounded-md p-gutter-sm">
+                    <dt class="font-mono text-label-md text-on-surface-variant uppercase">Assembly Position</dt>
+                    <dd id="comp-pos" class="font-body text-body-md text-on-surface">Upper Payload Layer</dd>
+                  </div>
+                  <div class="bg-void-bg border border-outline-variant rounded-md p-gutter-sm">
+                    <dt class="font-mono text-label-md text-on-surface-variant uppercase">Subsystem Type</dt>
+                    <dd id="comp-spec" class="font-body text-body-md text-on-surface">Long-Range RF + GPS</dd>
+                  </div>
+                </dl>
+                <p id="comp-mission" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Links atmospheric sensor readings to ground-station telemetry receivers during high-altitude trials.
+                </p>
+              </div>
+            </div>
+
+            <!-- Real Prototype Hardware Gallery -->
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <img loading="lazy" src="/assets/imported-media/cubesat-gps-telemetry-deck.webp" alt="CubeSat telemetry and GPS deck" class="h-24 w-full object-cover rounded-lg border border-outline-variant" srcset="/assets/imported-media/cubesat-gps-telemetry-deck-480.webp 480w, /assets/imported-media/cubesat-gps-telemetry-deck-800.webp 800w, /assets/imported-media/cubesat-gps-telemetry-deck.webp 1149w" sizes="(min-width: 1024px) 60vw, 100vw" width="1149" height="768" decoding="async">
+              <img loading="lazy" src="/assets/imported-media/cubesat-sensor-power-deck.webp" alt="CubeSat sensor and power management deck" class="h-24 w-full object-cover rounded-lg border border-outline-variant" srcset="/assets/imported-media/cubesat-sensor-power-deck-480.webp 480w, /assets/imported-media/cubesat-sensor-power-deck-800.webp 800w, /assets/imported-media/cubesat-sensor-power-deck.webp 1149w" sizes="(min-width: 1024px) 60vw, 100vw" width="1149" height="768" decoding="async">
+              <img loading="lazy" src="/assets/imported-media/research-lab-overview.webp" alt="CubeSat onboard flight compute base" class="h-24 w-full object-cover rounded-lg border border-outline-variant" srcset="/assets/imported-media/research-lab-overview-480.webp 480w, /assets/imported-media/research-lab-overview-800.webp 800w, /assets/imported-media/research-lab-overview.webp 967w" sizes="(min-width: 1024px) 60vw, 100vw" width="967" height="768" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documented Project Breakdown -->
+    <section id="project-doc" class="py-20 px-page-margin bg-deep-bg">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="doc-domain" data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">AEROSPACE · ENVIRONMENTAL MONITORING · EMBEDDED SYSTEMS</span>
+            <span id="doc-status" class="px-3 py-1 rounded-full bg-surface-high border border-outline text-warning font-mono text-label-md uppercase">Experimental Prototype</span>
+          </div>
+          <h2 id="doc-title" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-background">GENESIS 1.0 / GENESIS HAPS (CUBE-01)</h2>
+          <p id="doc-intro" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+            CUBE-01 is an experimental CubeSat-inspired environmental monitoring and disaster-detection platform. Operating on the pipeline <span class="font-mono text-secondary">SENSE → PROCESS → TRANSMIT → RECEIVE → ANALYSE → VISUALISE</span>, it integrates embedded sensing, GPS positioning, experimental edge visual analysis, long-range telemetry, and mission-control software.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-md text-secondary uppercase">Objectives</span>
+              <p id="doc-objectives" class="font-body text-body-md text-on-surface-variant">Environmental data acquisition, GPS-associated telemetry, experimental TinyML visual condition analysis, and ground-station monitoring.</p>
+            </div>
+            <div class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-md text-secondary uppercase">3-Tier Architecture</span>
+              <p id="doc-arch" class="font-body text-body-md text-on-surface-variant">Onboard payload (embedded flight compute, edge vision, and atmospheric sensors), terrestrial ground station receiver, and web-based mission-control dashboard.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-surface border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">PROGRAMME OVERVIEW &amp; CAPABILITIES</span>
+          <ul id="doc-milestones" class="flex flex-col gap-gutter-md text-body-md text-on-surface-variant">
+            <li class="pb-gutter-sm border-b border-outline-variant"><strong class="text-on-surface">Prototype Stack:</strong> Multi-layer modular bench assembly integrating perimeter solar arrays, embedded flight compute, environmental sensors, and GPS positioning.</li>
+            <li class="pb-gutter-sm border-b border-outline-variant"><strong class="text-on-surface">Ground Link:</strong> Dedicated terrestrial receiver and telemetry ingestion service feeding the CUBE-01 Ground Station Dashboard.</li>
+            <li><strong class="text-on-surface">Research Focus:</strong> Atmospheric sensor calibration, experimental onboard TinyML visual classification, and reliable long-range telemetry integration.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conceptual System Architecture Overview -->
+    <section id="conceptual-architecture" class="py-20 px-page-margin border-t border-outline-variant bg-void-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">SYSTEM ARCHITECTURE · CONCEPTUAL OVERVIEW</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+            Conceptual CubeSat Architecture
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+            CUBE-01 separates mechanical housing, solar-assisted power, onboard embedded sensing, experimental edge vision, long-range RF telemetry, and terrestrial mission control into modular subsystems.
+          </p>
+        </div>
+
+        <!-- Conceptual Power & Telemetry Flow Diagram (SVG) -->
+        <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg overflow-x-auto">
+          <svg viewBox="0 0 1120 340" class="w-full min-w-[760px] h-auto" role="img" aria-label="Conceptual CubeSat architecture diagram showing flight segment, RF telemetry link, and ground mission control">
+            <defs>
+              <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#55C7FF"></path>
+              </marker>
+              <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#398BFF"></path>
+              </marker>
+              <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"></path>
+              </marker>
+            </defs>
+
+            <!-- Background Panels -->
+            <rect x="16" y="16" width="680" height="308" rx="12" fill="#0B111C" stroke="#233044" stroke-width="1.5"></rect>
+            <text x="34" y="42" fill="#55C7FF" font-family="Spline Sans Mono, monospace" font-size="11" letter-spacing="1.5">FLIGHT SEGMENT // MODULAR CUBESAT PAYLOAD</text>
+
+            <rect x="736" y="16" width="368" height="308" rx="12" fill="#0B111C" stroke="#233044" stroke-width="1.5"></rect>
+            <text x="754" y="42" fill="#55C7FF" font-family="Spline Sans Mono, monospace" font-size="11" letter-spacing="1.5">GROUND SEGMENT // MISSION CONTROL</text>
+
+            <!-- Structural & Power -->
+            <rect x="34" y="242" width="644" height="62" rx="8" fill="#121B2B" stroke="#F59E0B" stroke-opacity="0.65"></rect>
+            <text x="50" y="268" fill="#FDE68A" font-family="Outfit, sans-serif" font-size="13" font-weight="600">Structural Chassis &amp; Electrical Power Subsystem</text>
+            <text x="50" y="288" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10.5">Modular standoff frame, perimeter solar array &amp; regulated power distribution</text>
+
+            <!-- Environmental & Edge Vision -->
+            <rect x="34" y="68" width="210" height="78" rx="8" fill="#121B2B" stroke="#233044"></rect>
+            <text x="48" y="92" fill="#E2E8F0" font-family="Outfit, sans-serif" font-size="12.5" font-weight="600">Environmental Sensing</text>
+            <text x="48" y="112" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10">Atmospheric · Air Quality · GPS</text>
+
+            <rect x="268" y="68" width="216" height="78" rx="8" fill="#121B2B" stroke="#233044"></rect>
+            <text x="284" y="92" fill="#E2E8F0" font-family="Outfit, sans-serif" font-size="12.5" font-weight="600">Edge Vision &amp; TinyML</text>
+            <text x="284" y="112" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10">Experimental Visual Observation</text>
+
+            <!-- Onboard Compute -->
+            <rect x="268" y="164" width="216" height="62" rx="8" fill="#121B2B" stroke="#398BFF" stroke-width="1.5"></rect>
+            <text x="284" y="188" fill="#F8FAFC" font-family="Outfit, sans-serif" font-size="13" font-weight="600">On-Board Flight Compute</text>
+            <text x="284" y="208" fill="#55C7FF" font-family="Spline Sans Mono, monospace" font-size="10">Sensor Polling &amp; Telemetry Framing</text>
+
+            <!-- RF Telemetry -->
+            <rect x="512" y="156" width="166" height="76" rx="8" fill="#121B2B" stroke="#55C7FF" stroke-width="1.5"></rect>
+            <text x="526" y="182" fill="#F8FAFC" font-family="Outfit, sans-serif" font-size="12.5" font-weight="600">RF Telemetry Link</text>
+            <text x="526" y="202" fill="#55C7FF" font-family="Spline Sans Mono, monospace" font-size="10">Long-Range Packet Tx</text>
+
+            <!-- Ground Station Receiver -->
+            <rect x="756" y="156" width="328" height="76" rx="8" fill="#121B2B" stroke="#55C7FF"></rect>
+            <text x="772" y="182" fill="#F8FAFC" font-family="Outfit, sans-serif" font-size="13" font-weight="600">Terrestrial Ground Station</text>
+            <text x="772" y="202" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10">RF Receiver · Local Status Display · Data Relay</text>
+
+            <!-- Backend & Mission Control -->
+            <rect x="756" y="248" width="328" height="56" rx="8" fill="#121B2B" stroke="#233044"></rect>
+            <text x="772" y="272" fill="#E2E8F0" font-family="Outfit, sans-serif" font-size="12.5" font-weight="600">Telemetry Ingestion &amp; Storage</text>
+            <text x="772" y="290" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10">Validation Service · Historical Telemetry Archive</text>
+
+            <rect x="756" y="68" width="328" height="68" rx="8" fill="#121B2B" stroke="#398BFF"></rect>
+            <text x="772" y="92" fill="#F8FAFC" font-family="Outfit, sans-serif" font-size="13" font-weight="600">Mission Control Web Dashboard</text>
+            <text x="772" y="112" fill="#94A3B8" font-family="Spline Sans Mono, monospace" font-size="10">Live Telemetry · GPS Tracking · Environmental Graphs</text>
+
+            <!-- Arrows -->
+            <line x1="139" y1="242" x2="139" y2="148" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-amber)"></line>
+            <line x1="376" y1="242" x2="376" y2="228" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-amber)"></line>
+            <line x1="244" y1="118" x2="268" y2="180" stroke="#398BFF" stroke-width="1.8" marker-end="url(#arrow-blue)"></line>
+            <line x1="376" y1="146" x2="376" y2="162" stroke="#398BFF" stroke-width="1.8" marker-end="url(#arrow-blue)"></line>
+            <line x1="484" y1="195" x2="510" y2="195" stroke="#55C7FF" stroke-width="1.8" marker-end="url(#arrow-cyan)"></line>
+
+            <!-- RF Link -->
+            <line x1="678" y1="195" x2="754" y2="195" stroke="#55C7FF" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow-cyan)"></line>
+            <text x="686" y="184" fill="#55C7FF" font-family="Spline Sans Mono, monospace" font-size="9.5">RF Link</text>
+
+            <!-- Ground Segment Internal Arrows -->
+            <line x1="920" y1="232" x2="920" y2="246" stroke="#398BFF" stroke-width="1.8" marker-end="url(#arrow-blue)"></line>
+            <line x1="920" y1="156" x2="920" y2="138" stroke="#55C7FF" stroke-width="1.8" marker-end="url(#arrow-cyan)"></line>
+          </svg>
+        </div>
+
+        <!-- 4 Conceptual Subsystem Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-mono text-label-md text-secondary uppercase">SUBSYSTEM 01 // STRUCTURE &amp; POWER</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-high border border-outline text-success font-mono text-label-md uppercase">Modular</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">Structural Chassis &amp; Solar Power</h3>
+            <p class="font-body text-body-md text-on-surface-variant">
+              A multi-tier standoff frame houses internal electronics and perimeter solar panels, providing regulated electrical power and mechanical stability for stacked payload decks.
+            </p>
+          </article>
+
+          <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-mono text-label-md text-secondary uppercase">SUBSYSTEM 02 // COMPUTE &amp; SENSING</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-high border border-outline text-success font-mono text-label-md uppercase">Integrated</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">Embedded Compute &amp; Environmental Array</h3>
+            <p class="font-body text-body-md text-on-surface-variant">
+              An onboard microcontroller coordinates atmospheric temperature, humidity, pressure, air-quality sensing, and GPS positioning into structured telemetry frames.
+            </p>
+          </article>
+
+          <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-mono text-label-md text-secondary uppercase">SUBSYSTEM 03 // VISION &amp; RF TELEMETRY</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-high border border-outline text-warning font-mono text-label-md uppercase">Experimental</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">Edge TinyML Vision &amp; Long-Range RF</h3>
+            <p class="font-body text-body-md text-on-surface-variant">
+              Combines an independent visual observation module exploring onboard TinyML environmental classification with a long-range RF telemetry link for compact status and sensor downlinks.
+            </p>
+          </article>
+
+          <article class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-mono text-label-md text-secondary uppercase">SUBSYSTEM 04 // GROUND SEGMENT</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-high border border-outline text-success font-mono text-label-md uppercase">Operational</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">Ground Station &amp; Mission Control</h3>
+            <p class="font-body text-body-md text-on-surface-variant">
+              A terrestrial receiver decodes incoming telemetry packets and forwards them to a web-based mission control platform for live graphing, GPS mapping, and historical logging.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simplified Functional Workflow -->
+    <section id="system-workflow" class="py-20 px-page-margin border-t border-outline-variant bg-deep-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">OPERATIONAL PIPELINE</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+            Functional Telemetry Workflow
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+            CUBE-01 follows a four-stage end-to-end pipeline from onboard environmental acquisition to real-time ground-station visualisation.
+          </p>
+        </div>
+
+        <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <li class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2">
+            <span class="font-mono text-label-md text-secondary">STAGE 01 // POWER &amp; INIT</span>
+            <h3 class="font-title text-title-md text-on-surface">Power &amp; System Startup</h3>
+            <span class="font-body text-body-md text-on-surface-variant">The solar-assisted power subsystem energises the onboard flight computer and initialises modular payload buses.</span>
+          </li>
+          <li class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2">
+            <span class="font-mono text-label-md text-secondary">STAGE 02 // ACQUISITION</span>
+            <h3 class="font-title text-title-md text-on-surface">Sensing &amp; Edge Vision</h3>
+            <span class="font-body text-body-md text-on-surface-variant">Environmental sensors and GPS capture atmospheric and positional metrics while the vision unit runs experimental TinyML observation.</span>
+          </li>
+          <li class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2">
+            <span class="font-mono text-label-md text-secondary">STAGE 03 // DOWNLINK</span>
+            <h3 class="font-title text-title-md text-on-surface">Telemetry Transmission</h3>
+            <span class="font-body text-body-md text-on-surface-variant">Onboard compute organises sensor and status data into compact packets transmitted over the long-range RF telemetry link.</span>
+          </li>
+          <li class="bg-surface border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-2">
+            <span class="font-mono text-label-md text-secondary">STAGE 04 // MISSION CONTROL</span>
+            <h3 class="font-title text-title-md text-on-surface">Ground Processing &amp; UI</h3>
+            <span class="font-body text-body-md text-on-surface-variant">The ground station receives and validates telemetry, archiving records and streaming live plots to the web dashboard.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CUBE-01 Ground Station Live Dashboard Integration -->
+    <section id="ground-station" class="py-20 px-page-margin border-t border-outline-variant bg-void-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">AZURE SYSTEMS · CUBE-01 GROUND STATION</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+              CUBE-01 Ground Station Dashboard
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose">
+              Real-time housekeeping, long-range RF telemetry reception, power-bus monitoring, and atmospheric sensor visualisation with clear separation between live telemetry and simulation modes.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">RF TELEMETRY LINK</span>
+            <p class="font-title text-title-lg text-on-surface">Long-Range Sub-GHz</p>
+            <p class="font-body text-body-md text-on-surface-variant">Packet reception, link-quality monitoring, and integrity validation for remote environmental telemetry.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">GROUND RECEIVER</span>
+            <p class="font-title text-title-lg text-on-surface">Embedded Receiver Unit</p>
+            <p class="font-body text-body-md text-on-surface-variant text-balance">Standalone terrestrial receiver with onboard status display and direct data forwarding to mission control.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">MISSION SOFTWARE</span>
+            <p class="font-title text-title-lg text-on-surface">Python Telemetry Core</p>
+            <p class="font-body text-body-md text-on-surface-variant">Backend ingestion service with schema validation, historical telemetry archiving, and live dashboard streaming.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">VISUAL SUBSYSTEM</span>
+            <p class="font-title text-title-lg text-on-surface">Edge Vision &amp; TinyML</p>
+            <p class="font-body text-body-md text-on-surface-variant">Experimental onboard TinyML visual classification with local payload storage for environmental observation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUBE-01 Hardware, Telemetry & Team Breakdown -->
+    <section id="cubesat-specs" class="py-20 px-page-margin border-t border-outline-variant bg-deep-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">ENGINEERING OVERVIEW</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+            Subsystems, Telemetry &amp; Contributors
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">ONBOARD SENSORS &amp; GPS</span>
+            <p class="font-title text-title-md text-on-surface">Atmospheric &amp; Positional Suite</p>
+            <p class="font-body text-body-md text-on-surface-variant">Integrated barometric pressure, ambient temperature, relative humidity, air-quality gas sensing, and GPS positioning.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">GROUND STATION</span>
+            <p class="font-title text-title-md text-on-surface">Terrestrial Receiver &amp; Display</p>
+            <p class="font-body text-body-md text-on-surface-variant">Portable ground receiver with local OLED status readouts, packet validation, and live mission-control relay.</p>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-md text-secondary uppercase">PROJECT CONTRIBUTORS</span>
+            <p class="font-title text-title-md text-on-surface">Azure Systems Team</p>
+            <p class="font-body text-body-md text-on-surface-variant">Subhajit Pal (Hardware), Trishan Dey (Software &amp; Integration), Hitesh Dash (Documentation &amp; Procurement), Shivam Banerjee (Research), Shankhadeep Mukherjee (Finance &amp; Strategy).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware & Bench Prototype Gallery -->
+    <section id="prototype-gallery" class="py-20 px-page-margin border-t border-outline-variant bg-void-bg">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase">PROTOTYPE HARDWARE GALLERY</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background">
+            GENESIS HAPS / CUBE-01 Bench &amp; Stack Assembly
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-detail-01.webp" alt="Assembled GENESIS HAPS CUBE-01 three-tier CubeSat prototype" class="w-full h-64 object-cover" srcset="/assets/imported-media/cubesat-detail-01-480.webp 480w, /assets/imported-media/cubesat-detail-01.webp 776w" sizes="(min-width: 1024px) 60vw, 100vw" width="776" height="768" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Assembled 3-tier CubeSat stack with side solar panels &amp; standoff chassis
+            </figcaption>
+          </figure>
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-side-cross-section.webp" alt="Side cross-section of CUBE-01 showing flight compute, environmental sensor deck, and telemetry module" class="w-full h-64 object-cover" srcset="/assets/imported-media/cubesat-side-cross-section-480.webp 480w, /assets/imported-media/cubesat-side-cross-section-800.webp 800w, /assets/imported-media/cubesat-side-cross-section.webp 1151w" sizes="(min-width: 1024px) 60vw, 100vw" width="1151" height="768" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Side cross-section: flight compute base, environmental sensor deck &amp; GPS antenna
+            </figcaption>
+          </figure>
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-solar-profile.webp" alt="Side profile of CUBE-01 showing solar cell array and mounting feet" class="w-full h-64 object-cover" width="508" height="767" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Perimeter solar cell array &amp; structural mounting base
+            </figcaption>
+          </figure>
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-exploded-overhead.webp" alt="Overhead exploded bench view of all three CUBE-01 decks and solar panels" class="w-full h-64 object-cover" srcset="/assets/imported-media/cubesat-exploded-overhead-480.webp 480w, /assets/imported-media/cubesat-exploded-overhead.webp 714w" sizes="(min-width: 1024px) 60vw, 100vw" width="714" height="662" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Exploded bench layout of sensor, telemetry, and solar power subsystems
+            </figcaption>
+          </figure>
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-disassembled-bench.webp" alt="Disassembled bench view with RF telemetry, GPS, and sensor decks" class="w-full h-64 object-cover" srcset="/assets/imported-media/cubesat-disassembled-bench-480.webp 480w, /assets/imported-media/cubesat-disassembled-bench-800.webp 800w, /assets/imported-media/cubesat-disassembled-bench.webp 1149w" sizes="(min-width: 1024px) 60vw, 100vw" width="1149" height="768" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Top RF telemetry &amp; GPS deck beside the sensor &amp; compute stack
+            </figcaption>
+          </figure>
+          <figure class="bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+            <img src="/assets/imported-media/cubesat-detail-02.webp" alt="Full GENESIS HAPS CUBE-01 prototype unit on workbench" class="w-full h-64 object-cover" width="513" height="768" decoding="async" loading="lazy">
+            <figcaption class="p-gutter-md border-t border-outline-variant font-mono text-mono-md text-on-surface-variant">
+              Completed CUBE-01 bench prototype ready for ground-link telemetry testing
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/assets/js/vendor/three.min.js" defer></script>
+
+  <script src="/assets/js/pages/cubesat.js" defer></script>
+
+
+
+  <footer class="py-12 px-page-margin border-t border-outline-variant bg-void-bg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-title text-title-md text-on-surface">AZURE SYSTEMS — Where Vision Meets Tech.</span>
+        <span class="font-mono text-mono-md text-on-surface-variant">© 2026 Azure Systems. We engineer ideas into possibilities.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-variant">
+        <a href="/projects/" class="hover:text-secondary transition-colors">Projects</a>
+        <a href="/research-innovation/" class="hover:text-secondary transition-colors">Research</a>
+        <a href="/team/" class="hover:text-secondary transition-colors">Team</a>
+        <a href="/news-updates/" class="hover:text-secondary transition-colors">News</a>
+        <a href="mailto:azuresystems2@gmail.com" class="hover:text-secondary transition-colors">azuresystems2@gmail.com</a>
+        <a href="https://instagram.com/azure_systems" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">@azure_systems</a>
+        <a href="https://youtube.com/@azuresystems?si=E6BQcpheZ59rpkEB" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+</body></html>

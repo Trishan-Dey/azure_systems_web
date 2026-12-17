@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Azure Systems image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0D12"/>
+      <stop offset="1" stop-color="#050609"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="25%" r="75%">
+      <stop offset="0" stop-color="#398BFF" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#8271D9" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#050609" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#079ff4"/>
+      <stop offset="0.52" stop-color="#0875e9"/>
+      <stop offset="1" stop-color="#064bc9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g transform="translate(540 292) scale(0.185)" fill="url(#mark)">
+    <path d="M324 0 401 130 159 551 0 551Z"/>
+    <path d="M417 159 572 419 408 419 338 296Z"/>
+    <path d="M324 444 587 444 649 550 261 550Z"/>
+  </g>
+  <text x="600" y="492" text-anchor="middle" font-family="Outfit, Ubuntu, Arial, sans-serif" font-size="28" fill="#F2F4F8" letter-spacing="6">AZURE SYSTEMS</text>
+  <text x="600" y="532" text-anchor="middle" font-family="Ubuntu, Arial, sans-serif" font-size="20" fill="#9299A8">Image pending</text>
+</svg>

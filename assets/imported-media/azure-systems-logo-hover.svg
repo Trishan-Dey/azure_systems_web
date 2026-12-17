@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 1198" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Systems — hover</title>
+  <desc id="desc">Luminous cyan-blue hover treatment of the Azure Systems logo.</desc>
+  <defs>
+    <linearGradient id="azureHover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37efff"/>
+      <stop offset=".34" stop-color="#05aaff"/>
+      <stop offset=".72" stop-color="#075fe8"/>
+      <stop offset="1" stop-color="#0645c8"/>
+    </linearGradient>
+    <filter id="blueGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.02  0 0 0 0 0.48  0 0 0 0 1  0 0 0 .8 0" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="url(#azureHover)" stroke="#4cecff" stroke-width="2" stroke-linejoin="round" filter="url(#blueGlow)">
+    <path d="M624 182 701 312 459 733 300 733Z"/>
+    <path d="M717 341 872 601 708 601 638 478Z"/>
+    <path d="M624 626 887 626 949 732 561 732Z"/>
+  </g>
+  <g fill="#eafaff" stroke="#087cf2" stroke-width="1.5" paint-order="stroke" filter="url(#blueGlow)" font-family="Montserrat, Avenir Next, Arial, sans-serif" text-anchor="middle">
+    <text x="624" y="940" font-size="174" font-weight="500" letter-spacing="20">AZURE</text>
+    <text x="624" y="1036" font-size="66" font-weight="700" letter-spacing="34">SYSTEMS</text>
+  </g>
+  <g fill="#c8f8ff" filter="url(#blueGlow)">
+    <path d="M106 1008h182v6H106zM955 1008h182v6H955z"/>
+  </g>
+</svg>

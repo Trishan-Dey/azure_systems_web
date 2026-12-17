@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/base.css">
+
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+
+.team-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 1rem;
+      align-items: start;
+    }
+    @media (min-width: 360px) {
+      .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+    }
+    @media (min-width: 768px) {
+      .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+    }
+    @media (min-width: 1024px) {
+      .team-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.5rem;
+      }
+    }
+
+    .team-card {
+      position: relative;
+      border-radius: 0.75rem;
+      border: 1px solid rgba(25, 51, 90, 0.75);
+      background-color: #0b162c;
+      overflow: hidden;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 320ms ease,
+                  box-shadow 320ms ease;
+    }
+    .team-card[data-expanded="true"] {
+      grid-column: 1 / -1;
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 20px 44px -18px rgba(6, 13, 28, 0.9), 0 0 0 1px rgba(56, 189, 248, 0.22);
+    }
+
+    .team-card__portrait {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      width: 100%;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 28%, rgba(56, 189, 248, 0.16), transparent 62%),
+        linear-gradient(160deg, #10203d 0%, #091326 55%, #060d1c 100%);
+    }
+    .team-card__media {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .team-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .team-card__gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(6, 13, 28, 0.42) 0%,
+        rgba(6, 13, 28, 0.06) 36%,
+        rgba(6, 13, 28, 0.68) 70%,
+        rgba(6, 13, 28, 0.96) 100%
+      );
+      pointer-events: none;
+    }
+    .team-card__hover-reveal {
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transform: translateY(6px);
+      transition: opacity 280ms ease, max-height 280ms ease, transform 280ms ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .team-card[data-expanded="false"]:hover {
+        transform: translateY(-4px);
+        border-color: rgba(56, 189, 248, 0.55);
+        box-shadow: 0 16px 36px -14px rgba(2, 8, 20, 0.85), 0 0 24px -6px rgba(56, 189, 248, 0.25);
+      }
+      .team-card[data-expanded="false"]:hover .team-card__media {
+        transform: scale(1.045);
+      }
+      .team-card[data-expanded="false"]:hover .team-card__hover-reveal {
+        opacity: 1;
+        max-height: 4.5rem;
+        transform: translateY(0);
+      }
+    }
+
+    .team-card__details {
+      animation: cardExpandFade 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes cardExpandFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .team-card,
+      .team-card__media,
+      .team-card__hover-reveal,
+      .team-card__details {
+        transition: none !important;
+        animation: none !important;
+      }
+      .team-card[data-expanded="false"]:hover {
+        transform: none;
+      }
+      .team-card[data-expanded="false"]:hover .team-card__media {
+        transform: none;
+      }
+    }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a.rounded-full, button.rounded-full { transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 220ms ease; }
+    a.rounded-full:active, button.rounded-full:active { transform: scale(0.97); }
+    article.rounded-xl, .project-item, .research-item { transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), border-color 220ms ease, box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+    @media (hover: hover) { article.rounded-xl:hover, .project-item:hover, .research-item:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -12px rgba(5, 6, 9, 0.7), 0 0 0 1px rgba(57, 139, 255, 0.16); } }
+    article.rounded-xl:active, .project-item:active, .research-item:active { transform: scale(0.99); }
+    #mobile-nav-drawer { opacity: 0; transform: translateY(-8px); transition: opacity 260ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1); }
+    #mobile-nav-drawer.is-open { opacity: 1; transform: translateY(0); }
+    #mobile-nav-drawer .mobile-nav-link { opacity: 0; transform: translateY(10px); transition: opacity 280ms cubic-bezier(0.16, 1, 0.3, 1), transform 280ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, color 150ms ease; }
+    #mobile-nav-drawer.is-open .mobile-nav-link { opacity: 1; transform: translateY(0); }
+    .reveal-ready { transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-pending { transform: translateY(18px) scale(0.99); }
+    .reveal-visible { transform: translateY(0) scale(1); }
+  </style>
+  <!-- Compact Pill Navigation -->
+  <title>Team | Azure Systems Engineering &amp; Leadership</title>
+  <meta name="description" content="Meet the Azure Systems team: the founder, engineers, designers and contributors building aerospace, robotics and AI projects.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://azure-systems-web.azuresystems.workers.dev/team/">
+  <link rel="sitemap" type="application/xml" href="https://azure-systems-web.azuresystems.workers.dev/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/azure-systems-symbol.svg">
+  <link rel="mask-icon" href="/assets/azure-systems-symbol.svg" color="#0875e9">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#050609">
+  <meta property="og:site_name" content="Azure Systems">
+  <meta property="og:title" content="Team | Azure Systems Engineering &amp; Leadership">
+  <meta property="og:description" content="Meet the Azure Systems team: the founder, engineers, designers and contributors building aerospace, robotics and AI projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azure-systems-web.azuresystems.workers.dev/team/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <meta property="og:image:width" content="1052">
+  <meta property="og:image:height" content="752">
+  <meta property="og:image:alt" content="GENESIS 1.0 / HAPS CUBE-01 CubeSat prototype by Azure Systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Team | Azure Systems Engineering &amp; Leadership">
+  <meta name="twitter:description" content="Meet the Azure Systems team: the founder, engineers, designers and contributors building aerospace, robotics and AI projects.">
+  <meta name="twitter:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://azure-systems-web.azuresystems.workers.dev/#organization","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","logo":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/azure-systems-symbol.svg"},"description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","email":"azuresystems2@gmail.com","sameAs":["https://instagram.com/azure_systems","https://youtube.com/@azuresystems"]},{"@type":"WebSite","@id":"https://azure-systems-web.azuresystems.workers.dev/#website","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","publisher":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://azure-systems-web.azuresystems.workers.dev/team/#webpage","url":"https://azure-systems-web.azuresystems.workers.dev/team/","name":"Team | Azure Systems Engineering & Leadership","description":"Meet the Azure Systems team: the founder, engineers, designers and contributors building aerospace, robotics and AI projects.","isPartOf":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#website"},"about":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en","dateModified":"2026-12-17","primaryImageOfPage":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png","width":1052,"height":752}},{"@type":"BreadcrumbList","@id":"https://azure-systems-web.azuresystems.workers.dev/team/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://azure-systems-web.azuresystems.workers.dev/"},{"@type":"ListItem","position":2,"name":"Team","item":"https://azure-systems-web.azuresystems.workers.dev/team/"}]}]}</script>
+</head><body class="bg-void-bg text-on-background font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-primary focus:text-on-primary focus:font-label">Skip to main content</a>
+  <header class="fixed top-0 inset-x-0 z-50 px-page-margin pt-gutter-md pointer-events-none">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+      <a href="/" class="pointer-events-auto inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-low border border-outline-variant hover:border-outline transition-colors">
+        <img src="/assets/azure-systems-symbol.svg" alt="Azure Systems logo" class="w-7 h-7 object-contain" width="649" height="551" decoding="async" loading="eager">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tracking-wide">AZURE SYSTEMS</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="pointer-events-auto hidden lg:flex items-center gap-gutter-xs px-2 py-1.5 rounded-full bg-surface-low border border-outline-variant">
+        <a href="/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Home</a>
+        <a href="/about/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">About</a>
+        <a href="/projects/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Projects</a>
+        <a href="/team/" aria-current="page" class="px-4 py-1.5 rounded-full bg-surface-high text-on-surface font-label text-label-md transition-colors">Team</a>
+        <a href="/research-innovation/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Research</a>
+        <a href="/news-updates/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">News</a>
+      </nav>
+
+      <div class="pointer-events-auto flex items-center gap-gutter-sm">
+        <a href="/contact/" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-full bg-primary text-on-primary font-label hover:bg-secondary transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-low text-on-surface border border-outline">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav-drawer" hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation" class="fixed inset-0 z-50 bg-void-bg flex flex-col justify-between p-page-margin lg:hidden">
+    <div class="flex items-center justify-between">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">AZURE SYSTEMS</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-outline">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav aria-label="Mobile links" class="flex flex-col gap-gutter-md my-auto">
+      <a href="/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Home</a>
+      <a href="/about/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">About</a>
+      <a href="/projects/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Projects</a>
+      <a href="/team/" class="font-display text-headline-lg-mobile text-on-surface py-2 border-b border-outline-variant">Team</a>
+      <a href="/research-innovation/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Research &amp; Innovation</a>
+      <a href="/news-updates/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">News &amp; Updates</a>
+    </nav>
+    <a href="/contact/" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-primary text-on-primary font-label">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate With Us</span>
+    </a>
+  </div>
+
+  <main id="main-content" class="pt-32 pb-24 px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">PEOPLE BEHIND AZURE SYSTEMS</span>
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-background">
+          Leadership &amp; Team
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose">
+          Select any member card to inspect their role, responsibilities, and profile details.
+        </p>
+      </div>
+
+      <!-- Reusable Responsive Portrait Card Grid (4-col desktop, 2-col tablet/mobile, 1-col <360px) -->
+      <div id="team-grid" class="team-grid" role="region" aria-label="Azure Systems leadership and team members"></div>
+    </div>
+  </main>
+
+  <script src="/assets/js/pages/team.js" defer></script>
+  
+
+
+
+  <footer class="py-12 px-page-margin border-t border-outline-variant bg-void-bg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-title text-title-md text-on-surface">AZURE SYSTEMS — Where Vision Meets Tech.</span>
+        <span class="font-mono text-mono-md text-on-surface-variant">© 2026 Azure Systems. We engineer ideas into possibilities.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-variant">
+        <a href="/projects/" class="hover:text-secondary transition-colors">Projects</a>
+        <a href="/research-innovation/" class="hover:text-secondary transition-colors">Research</a>
+        <a href="/team/" class="hover:text-secondary transition-colors">Team</a>
+        <a href="/news-updates/" class="hover:text-secondary transition-colors">News</a>
+        <a href="mailto:azuresystems2@gmail.com" class="hover:text-secondary transition-colors">azuresystems2@gmail.com</a>
+        <a href="https://instagram.com/azure_systems" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">@azure_systems</a>
+        <a href="https://youtube.com/@azuresystems?si=E6BQcpheZ59rpkEB" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+</body></html>

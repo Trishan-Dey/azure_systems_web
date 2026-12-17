@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Admin Dashboard is excluded from this deployment.
+Sitemap: https://azure-systems-web.azuresystems.workers.dev/sitemap.xml

@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/material-symbols-outlined-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+
+@media (pointer: fine) { .liquid-cursor-active, .liquid-cursor-active a, .liquid-cursor-active button { cursor: none; } }
+    #liquid-cursor-root { pointer-events: none; position: fixed; inset: 0; z-index: 9999; overflow: hidden; }
+    .cursor-orb { position: fixed; top: 0; left: 0; width: 14px; height: 14px; margin-left: -7px; margin-top: -7px; border-radius: 9999px; background-color: #55C7FF; mix-blend-mode: screen; will-change: transform; }
+    .cursor-ring { position: fixed; top: 0; left: 0; width: 40px; height: 40px; margin-left: -20px; margin-top: -20px; border-radius: 9999px; border: 1px solid rgba(85, 199, 255, 0.45); will-change: transform; transition: width 220ms ease, height 220ms ease, margin 220ms ease; }
+    .cursor-ring.is-hovering { width: 58px; height: 58px; margin-left: -29px; margin-top: -29px; border-color: rgba(57, 139, 255, 0.85); background-color: rgba(57, 139, 255, 0.08); }
+    a, button { -webkit-tap-highlight-color: transparent; }
+    a.rounded-full, button.rounded-full { transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 220ms ease; }
+    a.rounded-full:active, button.rounded-full:active { transform: scale(0.97); }
+    article.rounded-xl, .project-item, .research-item { transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1), border-color 220ms ease, box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+    @media (hover: hover) { article.rounded-xl:hover, .project-item:hover, .research-item:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -12px rgba(5, 6, 9, 0.7), 0 0 0 1px rgba(57, 139, 255, 0.16); } }
+    article.rounded-xl:active, .project-item:active, .research-item:active { transform: scale(0.99); }
+    #mobile-nav-drawer { opacity: 0; transform: translateY(-8px); transition: opacity 260ms cubic-bezier(0.16, 1, 0.3, 1), transform 260ms cubic-bezier(0.16, 1, 0.3, 1); }
+    #mobile-nav-drawer.is-open { opacity: 1; transform: translateY(0); }
+    #mobile-nav-drawer .mobile-nav-link { opacity: 0; transform: translateY(10px); transition: opacity 280ms cubic-bezier(0.16, 1, 0.3, 1), transform 280ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, color 150ms ease; }
+    #mobile-nav-drawer.is-open .mobile-nav-link { opacity: 1; transform: translateY(0); }
+    .reveal-ready { transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal-pending { transform: translateY(18px) scale(0.99); }
+    .reveal-visible { transform: translateY(0) scale(1); }
+  </style>
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <title>Projects | AI, Robotics &amp; Aerospace Prototypes | Azure Systems</title>
+  <meta name="description" content="Explore Azure Systems projects: the GENESIS 1.0 CubeSat, FALCON X aircraft, SURGE AI assistant, PANDA safety concept and KIVO delivery robotics.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://azure-systems-web.azuresystems.workers.dev/projects/">
+  <link rel="sitemap" type="application/xml" href="https://azure-systems-web.azuresystems.workers.dev/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/azure-systems-symbol.svg">
+  <link rel="mask-icon" href="/assets/azure-systems-symbol.svg" color="#0875e9">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#050609">
+  <meta property="og:site_name" content="Azure Systems">
+  <meta property="og:title" content="Projects | AI, Robotics &amp; Aerospace Prototypes | Azure Systems">
+  <meta property="og:description" content="Explore Azure Systems projects: the GENESIS 1.0 CubeSat, FALCON X aircraft, SURGE AI assistant, PANDA safety concept and KIVO delivery robotics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://azure-systems-web.azuresystems.workers.dev/projects/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <meta property="og:image:width" content="1052">
+  <meta property="og:image:height" content="752">
+  <meta property="og:image:alt" content="GENESIS 1.0 / HAPS CUBE-01 CubeSat prototype by Azure Systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | AI, Robotics &amp; Aerospace Prototypes | Azure Systems">
+  <meta name="twitter:description" content="Explore Azure Systems projects: the GENESIS 1.0 CubeSat, FALCON X aircraft, SURGE AI assistant, PANDA safety concept and KIVO delivery robotics.">
+  <meta name="twitter:image" content="https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://azure-systems-web.azuresystems.workers.dev/#organization","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","logo":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/azure-systems-symbol.svg"},"description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","email":"azuresystems2@gmail.com","sameAs":["https://instagram.com/azure_systems","https://youtube.com/@azuresystems"]},{"@type":"WebSite","@id":"https://azure-systems-web.azuresystems.workers.dev/#website","name":"Azure Systems","url":"https://azure-systems-web.azuresystems.workers.dev/","description":"Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology, and intelligent systems.","publisher":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://azure-systems-web.azuresystems.workers.dev/projects/#webpage","url":"https://azure-systems-web.azuresystems.workers.dev/projects/","name":"Projects | AI, Robotics & Aerospace Prototypes | Azure Systems","description":"Explore Azure Systems projects: the GENESIS 1.0 CubeSat, FALCON X aircraft, SURGE AI assistant, PANDA safety concept and KIVO delivery robotics.","isPartOf":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#website"},"about":{"@id":"https://azure-systems-web.azuresystems.workers.dev/#organization"},"inLanguage":"en","dateModified":"2026-12-17","primaryImageOfPage":{"@type":"ImageObject","url":"https://azure-systems-web.azuresystems.workers.dev/assets/imported-media/cubesat-prototype.png","width":1052,"height":752}},{"@type":"BreadcrumbList","@id":"https://azure-systems-web.azuresystems.workers.dev/projects/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://azure-systems-web.azuresystems.workers.dev/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://azure-systems-web.azuresystems.workers.dev/projects/"}]}]}</script>
+</head>
+<body class="bg-void-bg text-on-background font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-full focus:bg-primary focus:text-on-primary focus:font-label">Skip to main content</a>
+
+  <div id="liquid-cursor-root" aria-hidden="true" class="hidden">
+    <div id="cursor-ring" class="cursor-ring"></div>
+    <div id="cursor-orb" class="cursor-orb"></div>
+  </div>
+
+  <!-- Compact Pill Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 px-page-margin pt-gutter-md pointer-events-none">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+      <a href="/" class="pointer-events-auto inline-flex items-center gap-gutter-sm px-4 py-2 rounded-full bg-surface-low border border-outline-variant hover:border-outline transition-colors">
+        <img src="/assets/azure-systems-symbol.svg" alt="Azure Systems logo" class="w-7 h-7 object-contain" width="649" height="551" decoding="async" loading="eager">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface tracking-wide">AZURE SYSTEMS</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="pointer-events-auto hidden lg:flex items-center gap-gutter-xs px-2 py-1.5 rounded-full bg-surface-low border border-outline-variant">
+        <a href="/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Home</a>
+        <a href="/about/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">About</a>
+        <a href="/projects/" aria-current="page" class="px-4 py-1.5 rounded-full bg-surface-high text-on-surface font-label text-label-md transition-colors">Projects</a>
+        <a href="/team/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Team</a>
+        <a href="/research-innovation/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Research</a>
+        <a href="/news-updates/" class="px-4 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">News</a>
+      </nav>
+
+      <div class="pointer-events-auto flex items-center gap-gutter-sm">
+        <a href="/contact/" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded-full bg-primary text-on-primary font-label transition-colors hover:bg-secondary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-low text-on-surface border border-outline hover:border-primary transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav-drawer" hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation" class="fixed inset-0 z-50 bg-void-bg flex flex-col justify-between p-page-margin lg:hidden">
+    <div class="flex items-center justify-between">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">AZURE SYSTEMS</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-outline">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav aria-label="Mobile links" class="flex flex-col gap-gutter-md my-auto">
+      <a href="/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Home</a>
+      <a href="/about/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">About</a>
+      <a href="/projects/" class="font-display text-headline-lg-mobile text-on-surface py-2 border-b border-outline-variant">Projects</a>
+      <a href="/team/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Team</a>
+      <a href="/research-innovation/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">Research &amp; Innovation</a>
+      <a href="/news-updates/" class="font-display text-headline-lg-mobile text-on-surface-variant py-2 border-b border-outline-variant">News &amp; Updates</a>
+    </nav>
+    <a href="/contact/" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-primary text-on-primary font-label">
+      <span data-design-text-token="label-lg" class="font-label text-label-lg">Collaborate With Us</span>
+    </a>
+  </div>
+
+  <main id="main-content" class="pt-32 pb-24 px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+      <!-- Page Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary uppercase tracking-widest">ENGINEERING CATALOGUE</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-background">
+            Projects &amp; Prototypes
+          </h1>
+        </div>
+        <a href="/projects/cubesat/" class="inline-flex items-center gap-gutter-sm px-5 py-3 rounded-full bg-surface border border-outline hover:border-primary text-on-surface transition-colors self-start lg:self-auto">
+          <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">deployed_code</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Launch 3D CubeSat Explorer</span>
+        </a>
+      </div>
+
+      <!-- Domain & Status Filter Bars -->
+      <div class="flex flex-col gap-gutter-md pb-gutter-md border-b border-outline-variant">
+        <div role="toolbar" aria-label="Filter projects by engineering domain" class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant uppercase mr-2">Domain:</span>
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors">All Domains</button>
+          <button type="button" data-filter="aerospace" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Aerospace</button>
+          <button type="button" data-filter="robotics" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Robotics</button>
+          <button type="button" data-filter="ai" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Artificial Intelligence</button>
+          <button type="button" data-filter="embedded" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Embedded Systems</button>
+          <button type="button" data-filter="automation" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Automation</button>
+          <button type="button" data-filter="iot" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">IoT</button>
+          <button type="button" data-filter="experimental" aria-pressed="false" class="filter-btn px-4 py-2 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Experimental Systems</button>
+        </div>
+        <div role="toolbar" aria-label="Filter projects by development status" class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant uppercase mr-2">Status:</span>
+          <button type="button" data-status-filter="all" aria-pressed="true" class="status-filter-btn px-3.5 py-1.5 rounded-full bg-surface-high border border-primary text-on-surface font-label text-label-md transition-colors">All Statuses</button>
+          <button type="button" data-status-filter="under-development" aria-pressed="false" class="status-filter-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Under Development</button>
+          <button type="button" data-status-filter="active-development" aria-pressed="false" class="status-filter-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Active Development</button>
+          <button type="button" data-status-filter="successful" aria-pressed="false" class="status-filter-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Successful</button>
+          <button type="button" data-status-filter="concept" aria-pressed="false" class="status-filter-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors">Concept</button>
+        </div>
+      </div>
+
+      <!-- Catalogue Entries -->
+      <div id="projects-grid" class="flex flex-col gap-gutter-xl">
+        <!-- A. GENESIS 1.0 / GENESIS HAPS -->
+        <article data-domains="aerospace embedded experimental" data-status="under-development" class="project-item bg-surface border border-outline-variant rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-6 relative min-h-72 bg-surface-low">
+            <img loading="lazy" src="/assets/imported-media/cubesat-prototype.webp" alt="GENESIS 1.0 / HAPS CUBE-01 CubeSat prototype with white structural frame, side-mounted camera module, GPS patch antenna, and LoRa antenna" class="w-full h-full object-cover" srcset="/assets/imported-media/cubesat-prototype-480.webp 480w, /assets/imported-media/cubesat-prototype-800.webp 800w, /assets/imported-media/cubesat-prototype.webp 1052w" sizes="(min-width: 1024px) 60vw, 100vw" width="1052" height="752" decoding="async">
+          </div>
+          <div class="lg:col-span-6 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">AEROSPACE · CUBESAT · EMBEDDED SYSTEMS</span>
+                <span role="status" class="px-3 py-1 rounded-full bg-surface-high border border-outline text-warning font-mono text-label-md uppercase">Under Development</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">GENESIS 1.0 / GENESIS HAPS</h2>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">CubeSat High-Altitude Monitoring Platform (CUBE-01)</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Experimental high-altitude monitoring initiative focused on atmospheric observation, environmental data collection, and exploration of disaster-monitoring support technologies. Integrates embedded computing, environmental sensors, communication systems, data acquisition, and remote telemetry.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-end gap-gutter-sm">
+              <a href="/projects/cubesat/?project=genesis" class="inline-flex items-center gap-gutter-xs font-label text-primary hover:text-secondary transition-colors">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Project &amp; 3D View</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- B. FALCON X -->
+        <article data-domains="aerospace experimental" data-status="successful" class="project-item bg-surface border border-outline-variant rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-5 relative min-h-64 bg-surface-low">
+            <img loading="lazy" src="/assets/imported-media/falcon-x-airframe.webp" alt="Full fixed-wing airframe geometry of FALCON X paired with flight control transmitter" class="w-full h-full object-cover" srcset="/assets/imported-media/falcon-x-airframe-480.webp 480w, /assets/imported-media/falcon-x-airframe-800.webp 800w, /assets/imported-media/falcon-x-airframe-1200.webp 1200w, /assets/imported-media/falcon-x-airframe.webp 1600w" sizes="(min-width: 1024px) 60vw, 100vw" width="1600" height="912" decoding="async">
+          </div>
+          <div class="lg:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">AEROSPACE ENGINEERING</span>
+                <span role="status" class="px-3 py-1 rounded-full bg-surface-high border border-outline text-success font-mono text-label-md uppercase">Successful</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">FALCON X</h2>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">Experimental Fixed-Wing Aircraft</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Developed by founder Subhajit Pal, FALCON X explores aeromodelling and aerospace engineering principles across airframe design, propulsion integration, flight-control electronics, systems integration, and onboard climate sensor payloads.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Lead: Subhajit Pal</span>
+              <a href="/falcon-x/" class="inline-flex items-center gap-gutter-xs font-label text-primary hover:text-secondary transition-colors">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">View Specifications</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- C. SURGE -->
+        <article data-domains="ai experimental" data-status="successful" class="project-item bg-surface border border-outline-variant rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-5 relative min-h-64 bg-surface-low border-b lg:border-b-0 lg:border-r border-outline-variant flex items-center justify-center p-gutter-xl">
+            <img loading="lazy" src="/assets/imported-media/surge-ai-official-logo-0fc1dfc65a.webp" alt="Surge.AI official logo" class="max-h-40 w-auto object-contain" srcset="/assets/imported-media/surge-ai-official-logo-0fc1dfc65a-480.webp 480w, /assets/imported-media/surge-ai-official-logo-0fc1dfc65a-800.webp 800w, /assets/imported-media/surge-ai-official-logo-0fc1dfc65a.webp 1003w" sizes="(min-width: 1024px) 60vw, 100vw" width="1003" height="433" decoding="async">
+          </div>
+          <div class="lg:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">ARTIFICIAL INTELLIGENCE · SOFTWARE ENGINEERING</span>
+                <span role="status" class="px-3 py-1 rounded-full bg-surface-high border border-outline text-success font-mono text-label-md uppercase">Successful</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">SURGE</h2>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">Intelligent Personal AI Assistant — Think. Build. Evolve.</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Developed by Trishan Dey, Surge combines a native Android architecture and Python AI core to unify multi-provider LLMs (OpenAI, Gemini, Claude, Groq, OpenRouter), natural voice interaction, on-device wake-word detection, and intelligent task automation.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Lead: Trishan Dey</span>
+                <a href="https://github.com/Trishan-Dey/surge_ai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-secondary hover:text-on-surface transition-colors">
+                  <span>Trishan-Dey/surge_ai</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+              <a href="/surge/" class="inline-flex items-center gap-gutter-xs font-label text-primary hover:text-secondary transition-colors">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Project</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- D. PANDA & E. KIVO -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <article data-domains="ai experimental" data-status="concept" class="project-item bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+            <div class="h-60 bg-surface-low">
+              <img loading="lazy" src="/assets/imported-media/image-pending.svg" alt="PANDA spatial safety concept" class="w-full h-full object-cover" width="1200" height="800" decoding="async">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">ARTIFICIAL INTELLIGENCE · SECURITY</span>
+                  <span role="status" class="px-3 py-1 rounded-full bg-void-bg border border-outline text-tertiary font-mono text-label-md uppercase">Concept</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">PANDA</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Personal Assistance &amp; Navigation for Danger Awareness — conceptual intelligent personal safety application exploring location awareness, emergency alerts, and context-sensitive assistance for women and children.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Conceptual Architecture</span>
+                <a href="/panda/" class="inline-flex items-center gap-gutter-xs font-label text-primary hover:text-secondary transition-colors">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Concept</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-domains="robotics automation iot embedded experimental" data-status="concept" class="project-item bg-surface border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between">
+            <div class="h-60 bg-surface-low">
+              <img loading="lazy" src="/assets/imported-media/image-pending.svg" alt="KIVO last-mile delivery robotics prototype" class="w-full h-full object-cover" width="1200" height="800" decoding="async">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">ROBOTICS · AUTOMATION · IOT</span>
+                  <span role="status" class="px-3 py-1 rounded-full bg-void-bg border border-outline text-tertiary font-mono text-label-md uppercase">Concept</span>
+                </div>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">KIVO</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Experimental last-mile delivery robotics initiative exploring an intelligent autonomous mobile platform for goods transportation, integrating robotics, embedded systems, and smart navigation.
+                </p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant">Autonomous Mobility</span>
+                <a href="/avride/" class="inline-flex items-center gap-gutter-xs font-label text-primary hover:text-secondary transition-colors">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Concept</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p id="empty-filter-msg" hidden data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant py-12 text-center border border-outline-variant rounded-xl bg-surface">
+        No documented projects match that domain filter yet.
+      </p>
+    </div>
+  </main>
+
+  <footer class="py-12 px-page-margin border-t border-outline-variant bg-void-bg">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-title text-title-md text-on-surface">AZURE SYSTEMS — Where Vision Meets Tech.</span>
+        <span class="font-mono text-mono-md text-on-surface-variant">© 2026 Azure Systems. We engineer ideas into possibilities.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-on-surface-variant">
+        <a href="/projects/" class="hover:text-secondary transition-colors">Projects</a>
+        <a href="/research-innovation/" class="hover:text-secondary transition-colors">Research</a>
+        <a href="/team/" class="hover:text-secondary transition-colors">Team</a>
+        <a href="/news-updates/" class="hover:text-secondary transition-colors">News</a>
+        <a href="mailto:azuresystems2@gmail.com" class="hover:text-secondary transition-colors">azuresystems2@gmail.com</a>
+        <a href="https://instagram.com/azure_systems" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">@azure_systems</a>
+        <a href="https://youtube.com/@azuresystems?si=E6BQcpheZ59rpkEB" target="_blank" rel="noopener noreferrer" class="hover:text-secondary transition-colors">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/pages/projects.js" defer></script>
+  
+
+
+</body></html>

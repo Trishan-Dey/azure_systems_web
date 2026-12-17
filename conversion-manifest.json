@@ -1,0 +1,503 @@
+{
+  "conversion": {
+    "tool": "convert_azure_systems.py",
+    "generated": "2026-12-17",
+    "python": "3.13.2",
+    "source_archive": "stitch_azure_systems_official_website",
+    "source_screens": [
+      "azure_systems_404_not_found",
+      "azure_systems_about",
+      "azure_systems_admin_dashboard",
+      "azure_systems_avride",
+      "azure_systems_contact",
+      "azure_systems_cubesat_3d_project_detail",
+      "azure_systems_falcon_x",
+      "azure_systems_home",
+      "azure_systems_kivo",
+      "azure_systems_news_updates",
+      "azure_systems_panda",
+      "azure_systems_projects",
+      "azure_systems_research_innovation",
+      "azure_systems_surge",
+      "azure_systems_team"
+    ],
+    "preserved": [
+      "page layouts and section order",
+      "typography and font choices",
+      "colour palette and gradients",
+      "animations and transitions",
+      "SVG logos and illustrations",
+      "images and their aspect ratios",
+      "navigation and interactive components",
+      "project-specific visual identities",
+      "existing content"
+    ],
+    "changes": [
+      "Stitch screen links rewritten to clean routes",
+      "inline base64 images decoded into assets/imported-media",
+      "misplaced site footer moved to the end of the body (5 screens)",
+      "page scripts moved to assets/js/pages/*.js",
+      "Tailwind CSS compiled locally (tailwindcss 3.4 + forms + container-queries) and loaded from assets/css/tailwind.css instead of the CDN",
+      "10 Google-hosted Stitch images replaced with original project photos; 4 missing originals use a marked placeholder",
+      "page and library scripts deferred to avoid blocking rendering",
+      "fonts self-hosted (latin subset woff2 files) with a 16-icon Material Symbols subset instead of the 1.1 MB icon font",
+      "shared icon reset moved to assets/css/base.css",
+      "canonical URLs set to the production domain",
+      "Open Graph and Twitter Card metadata added",
+      "JSON-LD structured data added (Organization, WebSite, WebPage, BreadcrumbList, SoftwareApplication)",
+      "head structure repaired on screens that closed <head> early",
+      "local raster images converted to WebP with responsive srcset and dimensions",
+      "images lazy-loaded below the fold; hero image given high fetch priority",
+      "_headers, _redirects and site.webmanifest added for Cloudflare and identity",
+      "404 screen used as the Cloudflare custom 404.html",
+      "Google Search Console verification file copied to the site root unchanged",
+      "Admin Dashboard screen excluded from the deployment"
+    ]
+  },
+  "production_url": "https://azure-systems-web.azuresystems.workers.dev/",
+  "routes": [
+    {
+      "route": "/",
+      "file": "index.html"
+    },
+    {
+      "route": "/about/",
+      "file": "about/index.html"
+    },
+    {
+      "route": "/team/",
+      "file": "team/index.html"
+    },
+    {
+      "route": "/projects/",
+      "file": "projects/index.html"
+    },
+    {
+      "route": "/projects/cubesat/",
+      "file": "projects/cubesat/index.html"
+    },
+    {
+      "route": "/research-innovation/",
+      "file": "research-innovation/index.html"
+    },
+    {
+      "route": "/news-updates/",
+      "file": "news-updates/index.html"
+    },
+    {
+      "route": "/contact/",
+      "file": "contact/index.html"
+    },
+    {
+      "route": "/surge/",
+      "file": "surge/index.html"
+    },
+    {
+      "route": "/panda/",
+      "file": "panda/index.html"
+    },
+    {
+      "route": "/avride/",
+      "file": "avride/index.html"
+    },
+    {
+      "route": "/falcon-x/",
+      "file": "falcon-x/index.html"
+    },
+    {
+      "route": "404",
+      "file": "404.html"
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "page": "Home",
+      "source_screen": "azure_systems_home",
+      "title": "Azure Systems | AI, Robotics & Aerospace Technology",
+      "footer_relocated": false,
+      "description": "Discover Azure Systems, an engineering and technology startup exploring artificial intelligence, robotics, aerospace technology, and intelligent systems."
+    },
+    {
+      "route": "/about/",
+      "page": "About",
+      "source_screen": "azure_systems_about",
+      "title": "About Azure Systems | Technology & Engineering Startup",
+      "footer_relocated": false,
+      "description": "Learn about Azure Systems: a student-led team building practical systems in aerospace, robotics, artificial intelligence and embedded systems."
+    },
+    {
+      "route": "/team/",
+      "page": "Team",
+      "source_screen": "azure_systems_team",
+      "title": "Team | Azure Systems Engineering & Leadership",
+      "footer_relocated": true,
+      "description": "Meet the Azure Systems team: the founder, engineers, designers and contributors building aerospace, robotics and AI projects."
+    },
+    {
+      "route": "/projects/",
+      "page": "Projects",
+      "source_screen": "azure_systems_projects",
+      "title": "Projects | AI, Robotics & Aerospace Prototypes | Azure Systems",
+      "footer_relocated": false,
+      "description": "Explore Azure Systems projects: the GENESIS 1.0 CubeSat, FALCON X aircraft, SURGE AI assistant, PANDA safety concept and KIVO delivery robotics."
+    },
+    {
+      "route": "/projects/cubesat/",
+      "page": "CubeSat",
+      "source_screen": "azure_systems_cubesat_3d_project_detail",
+      "title": "CubeSat Development | GENESIS 1.0 / HAPS | Azure Systems",
+      "footer_relocated": true,
+      "description": "GENESIS 1.0 / HAPS (CUBE-01) is an experimental CubeSat-inspired platform for environmental monitoring, telemetry and disaster-detection research."
+    },
+    {
+      "route": "/research-innovation/",
+      "page": "Research & Innovation",
+      "source_screen": "azure_systems_research_innovation",
+      "title": "Research & Innovation | Engineering Notes | Azure Systems",
+      "footer_relocated": true,
+      "description": "Azure Systems engineering notes: CubeSat telemetry and sensor stacks, FALCON X climate payload architecture, and autonomous navigation research."
+    },
+    {
+      "route": "/news-updates/",
+      "page": "News & Updates",
+      "source_screen": "azure_systems_news_updates",
+      "title": "News & Updates | Azure Systems Milestones & Announcements",
+      "footer_relocated": true,
+      "description": "Read Azure Systems announcements, project milestones, research updates and team news, including the CUBE-01 hardware bench assembly."
+    },
+    {
+      "route": "/contact/",
+      "page": "Contact",
+      "source_screen": "azure_systems_contact",
+      "title": "Contact Azure Systems | Collaborate on Engineering Projects",
+      "footer_relocated": true,
+      "description": "Contact Azure Systems by email at azuresystems2@gmail.com or use the form to discuss research, project collaboration and partnerships."
+    },
+    {
+      "route": "/surge/",
+      "page": "Surge",
+      "source_screen": "azure_systems_surge",
+      "title": "SURGE | AI Personal Assistant | Azure Systems",
+      "footer_relocated": false,
+      "description": "SURGE is an intelligent personal AI assistant by Trishan Dey at Azure Systems, combining multi-provider LLMs, voice interaction and task automation."
+    },
+    {
+      "route": "/panda/",
+      "page": "Panda",
+      "source_screen": "azure_systems_panda",
+      "title": "PANDA | AI Safety & Navigation Concept | Azure Systems",
+      "footer_relocated": false,
+      "description": "PANDA is a conceptual Azure Systems project: an AI personal safety application exploring location awareness, emergency alerts and contextual help."
+    },
+    {
+      "route": "/avride/",
+      "page": "Avride",
+      "source_screen": "azure_systems_avride",
+      "title": "AVRIDE | Autonomous Delivery Robotics Concept | Azure Systems",
+      "footer_relocated": false,
+      "description": "AVRIDE (KIVO) is an experimental Azure Systems concept for autonomous last-mile delivery robotics using embedded systems and smart navigation."
+    },
+    {
+      "route": "/falcon-x/",
+      "page": "Falcon X",
+      "source_screen": "azure_systems_falcon_x",
+      "title": "FALCON X | Fixed-Wing Aerospace Platform | Azure Systems",
+      "footer_relocated": false,
+      "description": "FALCON X is an experimental fixed-wing aircraft by Subhajit Pal at Azure Systems, exploring airframe design, propulsion and climate sensing."
+    }
+  ],
+  "source_screens": {
+    "azure_systems_404_not_found": "azure_systems_404_not_found/code.html",
+    "azure_systems_about": "azure_systems_about/code.html",
+    "azure_systems_admin_dashboard": "azure_systems_admin_dashboard/code.html",
+    "azure_systems_avride": "azure_systems_avride/code.html",
+    "azure_systems_contact": "azure_systems_contact/code.html",
+    "azure_systems_cubesat_3d_project_detail": "azure_systems_cubesat_3d_project_detail/code.html",
+    "azure_systems_falcon_x": "azure_systems_falcon_x/code.html",
+    "azure_systems_home": "azure_systems_home/code.html",
+    "azure_systems_kivo": "azure_systems_kivo/code.html",
+    "azure_systems_news_updates": "azure_systems_news_updates/code.html",
+    "azure_systems_panda": "azure_systems_panda/code.html",
+    "azure_systems_projects": "azure_systems_projects/code.html",
+    "azure_systems_research_innovation": "azure_systems_research_innovation/code.html",
+    "azure_systems_surge": "azure_systems_surge/code.html",
+    "azure_systems_team": "azure_systems_team/code.html"
+  },
+  "copied_assets": {
+    "/assets/azure-systems-symbol.svg": {
+      "file": "assets/azure-systems-symbol.svg",
+      "bytes": 547,
+      "type": "image/svg+xml",
+      "sha1": "b5455eb92c",
+      "pages": [
+        "/",
+        "/404.html",
+        "about",
+        "avride",
+        "contact",
+        "falcon-x",
+        "news-updates",
+        "panda",
+        "projects",
+        "research-innovation",
+        "surge",
+        "team"
+      ],
+      "source": "/404.html"
+    },
+    "/assets/imported-media/azure-systems-official-logo-9808e251a5.svg": {
+      "file": "assets/imported-media/azure-systems-official-logo-9808e251a5.svg",
+      "bytes": 1051,
+      "type": "image/svg+xml",
+      "sha1": "9808e251a5",
+      "pages": [
+        "/"
+      ],
+      "source": "/"
+    },
+    "/assets/imported-media/azure-systems-logo-hover.svg": {
+      "file": "assets/imported-media/azure-systems-logo-hover.svg",
+      "bytes": 1643,
+      "type": "image/svg+xml",
+      "sha1": "08603c3896",
+      "pages": [
+        "/"
+      ],
+      "source": "/"
+    },
+    "/assets/imported-media/cubesat-prototype.png": {
+      "file": "assets/imported-media/cubesat-prototype.png",
+      "bytes": 351332,
+      "type": "image/png",
+      "sha1": "1414e37adc",
+      "pages": [
+        "/",
+        "projects"
+      ],
+      "source": "projects"
+    },
+    "/assets/imported-media/falcon-x-airframe.png": {
+      "file": "assets/imported-media/falcon-x-airframe.png",
+      "bytes": 473180,
+      "type": "image/png",
+      "sha1": "b10a1b6c51",
+      "pages": [
+        "/",
+        "falcon-x",
+        "projects"
+      ],
+      "source": "falcon-x"
+    },
+    "/assets/imported-media/image-pending-hero.svg": {
+      "file": "assets/imported-media/image-pending-hero.svg",
+      "bytes": 1065,
+      "type": "image/svg+xml",
+      "sha1": "ee12a0ef33",
+      "pages": [],
+      "source": "generated placeholder"
+    },
+    "/assets/imported-media/image-pending.svg": {
+      "file": "assets/imported-media/image-pending.svg",
+      "bytes": 1441,
+      "type": "image/svg+xml",
+      "sha1": "453206ed33",
+      "pages": [],
+      "source": "generated placeholder"
+    },
+    "/assets/imported-media/cubesat-detail-01.png": {
+      "file": "assets/imported-media/cubesat-detail-01.png",
+      "bytes": 442414,
+      "type": "image/png",
+      "sha1": "176ba41092",
+      "pages": [
+        "projects/cubesat"
+      ],
+      "source": "projects/cubesat"
+    },
+    "/assets/imported-media/cubesat-detail-02.png": {
+      "file": "assets/imported-media/cubesat-detail-02.png",
+      "bytes": 335974,
+      "type": "image/png",
+      "sha1": "d3ef82fe87",
+      "pages": [
+        "projects/cubesat"
+      ],
+      "source": "projects/cubesat"
+    },
+    "/assets/imported-media/cubesat-bench-prototype.jpg": {
+      "file": "assets/imported-media/cubesat-bench-prototype.jpg",
+      "bytes": 454233,
+      "type": "image/jpeg",
+      "sha1": "7e5e8d4d7c",
+      "pages": [],
+      "source": "img_20260822_wa0013_e921ef.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-gps-telemetry-deck.jpg": {
+      "file": "assets/imported-media/cubesat-gps-telemetry-deck.jpg",
+      "bytes": 1156746,
+      "type": "image/jpeg",
+      "sha1": "2a511034d4",
+      "pages": [],
+      "source": "img_20260822_wa0008_cbd030.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-sensor-power-deck.jpg": {
+      "file": "assets/imported-media/cubesat-sensor-power-deck.jpg",
+      "bytes": 1263184,
+      "type": "image/jpeg",
+      "sha1": "0d0b7ea6af",
+      "pages": [],
+      "source": "img_20260822_wa0021_91c235.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-side-cross-section.jpg": {
+      "file": "assets/imported-media/cubesat-side-cross-section.jpg",
+      "bytes": 1176349,
+      "type": "image/jpeg",
+      "sha1": "029809557d",
+      "pages": [],
+      "source": "img_20260822_wa0011_0a4c2e.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-solar-profile.jpg": {
+      "file": "assets/imported-media/cubesat-solar-profile.jpg",
+      "bytes": 336828,
+      "type": "image/jpeg",
+      "sha1": "ed4a4d3f0c",
+      "pages": [],
+      "source": "img_20260822_wa0018_64dfa4.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-exploded-overhead.jpg": {
+      "file": "assets/imported-media/cubesat-exploded-overhead.jpg",
+      "bytes": 713978,
+      "type": "image/jpeg",
+      "sha1": "f998bab1e0",
+      "pages": [],
+      "source": "img_20260822_wa0010_be77f9.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/cubesat-disassembled-bench.jpg": {
+      "file": "assets/imported-media/cubesat-disassembled-bench.jpg",
+      "bytes": 1226765,
+      "type": "image/jpeg",
+      "sha1": "fc5a7d3ddc",
+      "pages": [],
+      "source": "img_20260822_wa0020_11fe85.jpg/screen.jpeg"
+    },
+    "/assets/imported-media/research-lab-overview.png": {
+      "file": "assets/imported-media/research-lab-overview.png",
+      "bytes": 935080,
+      "type": "image/png",
+      "sha1": "1586fd523c",
+      "pages": [
+        "research-innovation"
+      ],
+      "source": "research-innovation"
+    },
+    "/assets/imported-media/surge-ai-official-logo-0fc1dfc65a.png": {
+      "file": "assets/imported-media/surge-ai-official-logo-0fc1dfc65a.png",
+      "bytes": 630213,
+      "type": "image/png",
+      "sha1": "0fc1dfc65a",
+      "pages": [
+        "surge"
+      ],
+      "source": "surge"
+    },
+    "/assets/imported-media/falcon-x-airframe-detail.png": {
+      "file": "assets/imported-media/falcon-x-airframe-detail.png",
+      "bytes": 452123,
+      "type": "image/png",
+      "sha1": "80f59f8c89",
+      "pages": [
+        "falcon-x"
+      ],
+      "source": "falcon-x"
+    },
+    "/assets/imported-media/falcon-x-motor-mount.jpg": {
+      "file": "assets/imported-media/falcon-x-motor-mount.jpg",
+      "bytes": 518819,
+      "type": "image/jpeg",
+      "sha1": "0fd96b3c4d",
+      "pages": [],
+      "source": "img_20261213_wa0006_fc8651.jpg/screen.jpeg"
+    }
+  },
+  "modified_files": [
+    ".assetsignore",
+    "404.html",
+    "DESIGN_SYSTEM_SOURCE.md",
+    "README.md",
+    "_headers",
+    "_redirects",
+    "about/index.html",
+    "assets/css/base.css",
+    "assets/css/fonts.css",
+    "assets/css/tailwind.css",
+    "assets/fonts/material-symbols-outlined-subset.woff2",
+    "assets/fonts/outfit-latin.woff2",
+    "assets/fonts/spline-sans-mono-latin.woff2",
+    "assets/fonts/ubuntu-400-latin.woff2",
+    "assets/fonts/ubuntu-500-latin.woff2",
+    "assets/fonts/ubuntu-700-latin.woff2",
+    "assets/js/pages/about.js",
+    "assets/js/pages/avride.js",
+    "assets/js/pages/contact.js",
+    "assets/js/pages/cubesat.js",
+    "assets/js/pages/falcon-x.js",
+    "assets/js/pages/home.js",
+    "assets/js/pages/news-updates.js",
+    "assets/js/pages/panda.js",
+    "assets/js/pages/projects.js",
+    "assets/js/pages/research-innovation.js",
+    "assets/js/pages/surge.js",
+    "assets/js/pages/team.js",
+    "assets/js/tailwind-config.js",
+    "assets/js/vendor/ScrollTrigger.min.js",
+    "assets/js/vendor/gsap.min.js",
+    "assets/js/vendor/three.min.js",
+    "avride/index.html",
+    "contact/index.html",
+    "falcon-x/index.html",
+    "google581f9873a9c2ca88.html",
+    "index.html",
+    "news-updates/index.html",
+    "panda/index.html",
+    "projects/cubesat/index.html",
+    "projects/index.html",
+    "research-innovation/index.html",
+    "robots.txt",
+    "site.webmanifest",
+    "sitemap.xml",
+    "surge/index.html",
+    "team/index.html",
+    "wrangler.jsonc"
+  ],
+  "excluded_dashboard_files": [
+    "C:/Users/INTEL/Desktop/stitch_azure_systems_official_website/azure_systems_admin_dashboard/code.html"
+  ],
+  "outstanding_configuration": [
+    {
+      "item": "Original artwork for 4 images",
+      "where": "Home hero backdrop, KIVO, PANDA and AVRIDE images",
+      "action": "No local original exists for these 4 images. They currently show a marked placeholder. Supply the source files and add them to REMOTE_IMAGE_SOURCES / update the sources, then rebuild."
+    },
+    {
+      "item": "Admin Dashboard",
+      "where": "source screen azure_systems_admin_dashboard",
+      "action": "Not deployed. A real dashboard needs server-side authentication; a static page cannot protect data."
+    },
+    {
+      "item": "Google Search Console",
+      "where": "Google Search Console property for https://azure-systems-web.azuresystems.workers.dev/",
+      "action": "Verify ownership (HTML file or DNS), then submit /sitemap.xml and request indexing for the homepage. Not done automatically."
+    },
+    {
+      "item": "Custom domain",
+      "where": "Cloudflare Workers settings",
+      "action": "When a custom domain is connected, update PRODUCTION_URL in convert_azure_systems.py and rebuild so canonicals, sitemap, robots.txt and JSON-LD all use it."
+    },
+    {
+      "item": "Additional social profiles",
+      "where": "Organization.sameAs in JSON-LD",
+      "action": "Only Instagram and YouTube are currently linked from the site. Add LinkedIn, GitHub or X only after those official profiles are verified."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+AZURE SYSTEMS — CONVERSION AUDIT
+=================================
+Generated : 2026-12-17
+Output    : azure-systems-cloudflare/
+Domain    : https://azure-systems-web.azuresystems.workers.dev/
+
+PART A — STRUCTURAL CHECKS (performed by convert_azure_systems.py)
+------------------------------------------------------------------
+[PASS] All 12 public routes + 404 have an index/404 file
+       13 files found
+[PASS] Correct canonical URL, viewport and metadata in <head> on every route
+       13 pages OK
+[PASS] Unique titles and meta descriptions on every page
+       13 unique titles, 13 unique descriptions
+[PASS] JSON-LD parses and includes Organization, WebSite and WebPage
+       all structured data valid
+[PASS] Every local asset and internal link resolves
+       418 local references checked
+[PASS] All Google-hosted Stitch images are replaced by local files
+       10 original photos + 4 marked placeholders (listed in PART C)
+[PASS] Tailwind CSS is compiled locally and loaded from the site
+       assets/css/tailwind.css (31977 bytes), no CDN request
+[PASS] Fonts are self-hosted (latin subsets + 16-icon Material Symbols subset)
+       6 woff2 files, no Google Fonts request
+[PASS] GSAP, ScrollTrigger and three.js are self-hosted
+       3 local vendor files, no cdnjs request
+[PASS] No legacy Stitch screen links remain
+       no ../*/*.html links
+[PASS] No unresolved domain placeholder
+       production URL used everywhere
+[PASS] No old Pages domain
+       clean
+[PASS] Admin Dashboard is not deployed
+       dashboard screen excluded
+[PASS] Root verification files are copied unchanged
+       google581f9873a9c2ca88.html byte-identical
+[PASS] No Admin Dashboard link in public pages
+       no public way in
+[PASS] Contact form posts to the Formspree endpoint
+       assets/js/pages/contact.js posts to https://formspree.io/f/xljnbada
+[PASS] Success message follows a real POST only
+       success text is inside the response.ok branch
+[PASS] Sitemap lists every indexable route with trailing slashes and no 404
+       12 URLs, all on https://azure-systems-web.azuresystems.workers.dev
+[PASS] robots.txt references the production sitemap
+       Sitemap: https://azure-systems-web.azuresystems.workers.dev/sitemap.xml
+[PASS] Cloudflare and identity files at the repository root
+       index.html, 404.html, robots.txt, sitemap.xml, _headers, _redirects, site.webmanifest, wrangler.jsonc
+[PASS] Every local image has alt text, dimensions and a loading hint
+       45 local images checked
+[PASS] Documentation files present
+       README.md, DESIGN_SYSTEM_SOURCE.md, conversion-manifest.json, conversion-audit.txt
+
+Result: 22/22 structural checks passed.
+
+PART B — ASSET AND LINK DETAIL
+------------------------------
+
+Routes generated      : 13 (12 public routes + 404)
+Remote images replaced: 19 image tags, 14 unique URLs
+  copied from project photos : 8
+  reused local assets        : 2
+  marked placeholders        : 4
+Images decoded        : 20 files in assets/imported-media/ and assets/
+Links rewritten       : 254
+Favicon links fixed   : 13
+OG image links fixed  : 13
+Scripts extracted     : 21 page script blocks
+Shared CSS dedup      : 12 pages used the shared block
+Heads repaired        : 6 pages
+Pages with SEO data   : 13 pages
+WebP images written   : 41 files
+Images switched to WebP: 22 tags
+Tailwind CSS          : 31977 bytes (local)
+Fonts self-hosted     : 6 woff2 files
+
+PART C — KNOWN LIMITATIONS
+-------------------------
+These 4 Stitch images have no local original in the project. They show
+a marked local placeholder until the source files are supplied:
+  - Home hero: high-altitude stratospheric backdrop
+  - KIVO autonomous delivery rover photo (home, projects)
+  - PANDA spatial safety visualisation (home, projects, panda)
+  - AVRIDE autonomous delivery rover concept (avride)
+
+* Tailwind CSS is compiled locally into assets/css/tailwind.css and the
+  CDN script is not used. Rebuild it with `node build_tailwind.cjs` or by
+  running `python convert_azure_systems.py` again. Node is only needed at build time.
+* The contact form posts to Formspree at https://formspree.io/f/xljnbada.
+  That endpoint was not exercised, so no inquiry was sent.
+* GSAP 3.12.5, ScrollTrigger 3.12.5 and three.js r128 are copied from
+  site-vendor/ into assets/js/vendor/ and loaded locally.
+
+PART D — BROWSER-BASED CHECKS
+-----------------------------
+The checks above are static (files, links, metadata). This script does not
+open a browser. Browser results are added below by hand after a visual and
+interaction review.
