@@ -174,7 +174,18 @@ When a custom domain is connected, change `PRODUCTION_URL` in `convert_azure_sys
 and rebuild, so canonicals, sitemap, robots.txt and JSON-LD all use the new
 domain.
 
-## 9. Future updates
+## 9. Social sharing previews
+
+Every indexable page ships a full Open Graph set (og:site_name, og:title,
+og:description, og:type, og:url, og:locale, og:image, og:image:secure_url,
+og:image:type, og:image:width, og:image:height, og:image:alt) and a matching
+Twitter Card (summary_large_image with twitter:title, twitter:description,
+twitter:image and twitter:image:alt). A dedicated 1200x630 social sharing image
+lives at `assets/imported-media/azure-systems-social-share.png` and is the
+default card for every page; the CubeSat detail, SURGE and Falcon X pages use
+genuine project artwork instead.
+
+## 10. Future updates
 
 1. Get the new Stitch export ZIP.
 2. Run `python convert_azure_systems.py --zip path/to/export.zip`.

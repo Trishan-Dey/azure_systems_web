@@ -51,7 +51,10 @@
       "_headers, _redirects and site.webmanifest added for Cloudflare and identity",
       "404 screen used as the Cloudflare custom 404.html",
       "Google Search Console verification file copied to the site root unchanged",
-      "Admin Dashboard screen excluded from the deployment"
+      "Admin Dashboard screen excluded from the deployment",
+      "complete Open Graph set (og:site_name, og:type, og:locale, og:url, og:image, og:image:secure_url, og:image:type, og:image:width, og:image:height, og:image:alt) added to every indexable page",
+      "Twitter Card summary_large_image with twitter:image:alt added to every indexable page",
+      "dedicated 1200x630 social sharing image created for the default card; per-page real artwork used for CubeSat, SURGE and Falcon X"
     ]
   },
   "production_url": "https://azure-systems-web.azuresystems.workers.dev/",
