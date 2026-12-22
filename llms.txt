@@ -1,0 +1,28 @@
+# Azure Systems
+
+> Azure Systems is a technology and engineering startup focused on artificial intelligence, robotics, aerospace technology and intelligent systems.
+
+## Company
+- Website: https://azure-systems-web.azuresystems.workers.dev/
+- Contact: azuresystems2@gmail.com
+- Founder: Trishan Dey
+- Focus: AI, robotics, aerospace, embedded systems, intelligent digital systems
+
+## Projects
+- GENESIS 1.0 CubeSat: https://azure-systems-web.azuresystems.workers.dev/projects/cubesat/
+- FALCON X: https://azure-systems-web.azuresystems.workers.dev/falcon-x/
+- SURGE: https://azure-systems-web.azuresystems.workers.dev/surge/
+- PANDA: https://azure-systems-web.azuresystems.workers.dev/panda/
+- AVRIDE: https://azure-systems-web.azuresystems.workers.dev/avride/
+
+## Key pages
+- Home: https://azure-systems-web.azuresystems.workers.dev/
+- About: https://azure-systems-web.azuresystems.workers.dev/about/
+- Team: https://azure-systems-web.azuresystems.workers.dev/team/
+- Projects: https://azure-systems-web.azuresystems.workers.dev/projects/
+- Research and innovation: https://azure-systems-web.azuresystems.workers.dev/research-innovation/
+- News and updates: https://azure-systems-web.azuresystems.workers.dev/news-updates/
+- Contact: https://azure-systems-web.azuresystems.workers.dev/contact/
+
+## Notes
+- llms.txt is supplementary. robots.txt and sitemap.xml remain authoritative.

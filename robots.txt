@@ -1,5 +1,29 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 
-# Admin Dashboard is excluded from this deployment.
+# Search and answer engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search and retrieval crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# AI training crawlers are allowed for this public site; change to Disallow
+# if Azure Systems later restricts training use of its content.
+User-agent: GPTBot
+Allow: /
+
+# Admin Dashboard is not part of this deployment.
+
 Sitemap: https://azure-systems-web.azuresystems.workers.dev/sitemap.xml
